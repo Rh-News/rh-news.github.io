@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Zugriffstest</title>
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:#000824; color:#fff;
+    font-family:"Segoe UI", Roboto, Arial, sans-serif; text-align:center; padding:24px; box-sizing:border-box; }
+  .ok { font-size:64px; line-height:1; color:#2f9e44; }
+  h1 { font-size:26px; margin:12px 0 8px; }
+  p { color:#9fb3c8; margin:6px 0; font-size:15px; }
+  button { margin-top:18px; font:inherit; font-size:16px; padding:12px 20px; border-radius:999px; border:0; background:#0f72b5; color:#fff; }
+</style>
+</head>
+<body>
+<main>
+  <div class="ok">✓</div>
+  <h1>Zugriff funktioniert</h1>
+  <p>Diese Seite ist auf diesem Gerät erreichbar.</p>
+  <p id="geraet"></p>
+  <button id="ton">Tontest abspielen</button>
+  <p id="tonergebnis"></p>
+</main>
+<script>
+  document.getElementById("geraet").textContent = "Bildschirm: " + screen.width + " × " + screen.height;
+  document.getElementById("ton").onclick = () => {
+    const a = new Audio("../muster/audio/florian-hd.mp3");
+    a.play().then(() => {
+      document.getElementById("tonergebnis").textContent = "Ton läuft ✓ (stoppt nach 5 Sekunden)";
+      setTimeout(() => a.pause(), 5000);
+    }).catch(() => { document.getElementById("tonergebnis").textContent = "Ton konnte nicht abgespielt werden."; });
+  };
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+ "format": 1,
+ "tag": "2026-12-07",
+ "datumText": "Montag, 7. Dezember 2026",
+ "erstellt": "2026-12-07T17:45:11.220Z",
+ "dauer": 144.7,
+ "video": "lagebild.mp4",
+ "videoBytes": 14181382,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1720311,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "EU zahlt Frankreich erste SAFE-Rate",
+  "SIPRI Top 100: Rheinmetall auf Rang 16",
+  "Destinus: Ruta Block 2 bis Jahresende",
+  "JASSM ACE GL: Rheinmetall/Diehl mögliche Partner",
+  "Ukraine fängt 80 % der Jet-Drohnen ab"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Wochenend-Rückblick",
+   "start": 13.95
+  },
+  {
+   "titel": "EU zahlt Frankreich erste SAFE-Rate",
+   "start": 38.67
+  },
+  {
+   "titel": "SIPRI Top 100: Rheinmetall auf Rang 16",
+   "start": 54.54
+  },
+  {
+   "titel": "Destinus: Ruta Block 2 bis Jahresende",
+   "start": 75.46
+  },
+  {
+   "titel": "JASSM ACE GL: Rheinmetall/Diehl mögliche Partner",
+   "start": 90.8
+  },
+  {
+   "titel": "Ukraine fängt 80 % der Jet-Drohnen ab",
+   "start": 101.52
+  },
+  {
+   "titel": "Termine",
+   "start": 113.09
+  },
+  {
+   "titel": "Aktie",
+   "start": 123.76
+  },
+  {
+   "titel": "Ende",
+   "start": 140.3,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Mychajlo Drapatyj – Foto: Міністерство оборони України, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:MichaelDrapatyiGeneral-Major_(cropped).webp",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "JASSM ACE GL: Rheinmetall/Diehl mögliche Partner – Foto: U.S. Air Force, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Agm-158_JASSM.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

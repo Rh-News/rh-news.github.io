@@ -1,0 +1,87 @@
+{
+ "format": 1,
+ "tag": "2026-12-11",
+ "datumText": "Freitag, 11. Dezember 2026",
+ "erstellt": "2026-12-11T05:22:43.552Z",
+ "dauer": 142.65,
+ "video": "lagebild.mp4",
+ "videoBytes": 13816803,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1695706,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Haushaltsausschuss billigt sieben Vorhaben",
+  "Rheinmetall zeigt Boxer-Flugabwehrpanzer",
+  "16 Ballistikraketen auf Kyjiw und Dnipro",
+  "EU-Haushaltsgipfel auf Januar vertagt",
+  "Kaliningrad: Putin kündigt Verstärkung an"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Haushaltsausschuss billigt sieben Vorhaben",
+   "start": 11.67
+  },
+  {
+   "titel": "Rheinmetall zeigt Boxer-Flugabwehrpanzer",
+   "start": 36.06
+  },
+  {
+   "titel": "16 Ballistikraketen auf Kyjiw und Dnipro",
+   "start": 59.2
+  },
+  {
+   "titel": "EU-Haushaltsgipfel auf Januar vertagt",
+   "start": 79.16
+  },
+  {
+   "titel": "Kaliningrad: Putin kündigt Verstärkung an",
+   "start": 96.91
+  },
+  {
+   "titel": "Termine",
+   "start": 110.57
+  },
+  {
+   "titel": "Aktie",
+   "start": 124.43
+  },
+  {
+   "titel": "Ende",
+   "start": 138.27,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Boris Pistorius – Foto: Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2025-05-05_Unterzeichnung_des_Koalitionsvertrages_der_21._Wahlperiode_des_Bundestages_by_Sandro_Halank%E2%80%93036.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Wladimir Putin – Foto: Пресс-служба Президента России, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Haushaltsausschuss billigt sieben Vorhaben – Foto: Bernd vdB, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Patriot_missile_launch_b.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "EU-Haushaltsgipfel auf Januar vertagt – Foto: Christian Lambiotte, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Brussels_Extraordinary_European_Council,_21.09.2001_(P-008403_00-1).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

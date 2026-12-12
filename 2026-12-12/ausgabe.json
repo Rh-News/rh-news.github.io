@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "tag": "2026-12-12",
+ "datumText": "Samstag, 12. Dezember 2026",
+ "erstellt": "2026-12-12T05:20:09.354Z",
+ "dauer": 143.8,
+ "video": "lagebild.mp4",
+ "videoBytes": 14461118,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1709596,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Bundeswehr plant Paket über 8 Mrd. €",
+  "CSG baut RDX-Sprengstoffwerk in Estland",
+  "Russland plant 2027 mehr Jet-Drohnen",
+  "BDSV: Flächenrecht bremst neue Werke",
+  "Evonik plant Anlage für Raketentreibstoff"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Bundeswehr plant Paket über 8 Mrd. €",
+   "start": 13.22
+  },
+  {
+   "titel": "CSG baut RDX-Sprengstoffwerk in Estland",
+   "start": 39.7
+  },
+  {
+   "titel": "Russland plant 2027 mehr Jet-Drohnen",
+   "start": 57.23
+  },
+  {
+   "titel": "BDSV: Flächenrecht bremst neue Werke",
+   "start": 76.09
+  },
+  {
+   "titel": "Evonik plant Anlage für Raketentreibstoff",
+   "start": 95.09
+  },
+  {
+   "titel": "Termine",
+   "start": 109.92
+  },
+  {
+   "titel": "Aktie",
+   "start": 126.89
+  },
+  {
+   "titel": "Ende",
+   "start": 138.86,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Bundeswehr plant Paket über 8 Mrd. € – Foto: Markus Rauchenberger, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:German_soldiers_maneuver_an_M270_multiple_launch_rocket_system_during_training_at_the_7th_Army_Joint_Multinational_Training_Command%27s_Grafenwoehr_Training_Area_in_Grafenwoehr,_Germany,_Nov._12,_2013,_as_part_131112-A-BS310-105.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Russland plant 2027 mehr Jet-Drohnen – Foto: Main Directorate of Intelligence of the Ministry…, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Remains_of_a_downed_Geran-2_drone_in_Kyiv,_2022-12-14.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "BDSV: Flächenrecht bremst neue Werke – Foto: Wolkenkratzer, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigswinter_aus_s%C3%BCd%C3%B6stlicher_Richtung.JPG",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Evonik plant Anlage für Raketentreibstoff – Foto: W. Oelen, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Ammonium_perchlorate_100g.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

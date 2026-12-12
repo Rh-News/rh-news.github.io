@@ -1,0 +1,92 @@
+{
+ "format": 1,
+ "tag": "2026-12-10",
+ "datumText": "Donnerstag, 10. Dezember 2026",
+ "erstellt": "2026-12-10T05:21:56.119Z",
+ "dauer": 138.5,
+ "video": "lagebild.mp4",
+ "videoBytes": 16410785,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1645907,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "US-Haushaltsfrist: CR und NDAA",
+  "Bundeswehr: 150 neue Verbände bis 2029",
+  "Ukraine: Sprengstoffmangel",
+  "Griechenland zahlt nicht mehr in PURL ein",
+  "Frankreich: Mirage-Jets und Aster für Kiew"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "US-Haushaltsfrist: CR und NDAA",
+   "start": 10.19
+  },
+  {
+   "titel": "Bundeswehr: 150 neue Verbände bis 2029",
+   "start": 32.14
+  },
+  {
+   "titel": "Ukraine: Sprengstoffmangel",
+   "start": 50.23
+  },
+  {
+   "titel": "Griechenland zahlt nicht mehr in PURL ein",
+   "start": 69.87
+  },
+  {
+   "titel": "Frankreich: Mirage-Jets und Aster für Kiew",
+   "start": 87.33
+  },
+  {
+   "titel": "Termine",
+   "start": 102.65
+  },
+  {
+   "titel": "Aktie",
+   "start": 118.23
+  },
+  {
+   "titel": "Ende",
+   "start": 134.19,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Giorgos Gerapetritis – Foto: Υπουργείο Εξωτερικών, Wikimedia Commons, CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Israeli_Foreign_Minister_Eli_Cohen_visit_to_Greece,_July_2023_01_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "US-Haushaltsfrist: CR und NDAA – Foto: Martin Falbisoner, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Bundeswehr: 150 neue Verbände bis 2029 – Foto: Jörg Zägel, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Berlin,_Tiergarten,_Reichpietschufer,_Bendler-Block_02.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Ukraine: Sprengstoffmangel – Foto: RG72, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Kontra%C5%ADtankaj_minoj_TM62M_%C4%89e_militkontrolejo_en_Zaporo%C4%B5a_provinco_02.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Griechenland zahlt nicht mehr in PURL ein – Foto: Romaine, Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Brussels-NATO_headquarters.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Frankreich: Mirage-Jets und Aster für Kiew – Foto: Повітряне командування \"Захід\" Повітряних Сил ЗС…, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Mirage_2000-5F_ukr.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

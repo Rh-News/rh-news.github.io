@@ -1,0 +1,92 @@
+{
+ "format": 1,
+ "tag": "2026-12-09",
+ "datumText": "Mittwoch, 9. Dezember 2026",
+ "erstellt": "2026-12-09T05:22:07.242Z",
+ "dauer": 139.9,
+ "video": "lagebild.mp4",
+ "videoBytes": 15180180,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1662512,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Heeresflugabwehr wieder aufgestellt",
+  "Endspurt bei Beschaffungsvorlagen",
+  "Trump droht mit Ukraine-Hilfestopp",
+  "PGZ baut 155-mm-Fertigung aus",
+  "NDAA-Kompromiss mit Munitions-Multiyear"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Heeresflugabwehr wieder aufgestellt",
+   "start": 13.35
+  },
+  {
+   "titel": "Endspurt bei Beschaffungsvorlagen",
+   "start": 33.64
+  },
+  {
+   "titel": "Trump droht mit Ukraine-Hilfestopp",
+   "start": 53.58
+  },
+  {
+   "titel": "PGZ baut 155-mm-Fertigung aus",
+   "start": 72.2
+  },
+  {
+   "titel": "NDAA-Kompromiss mit Munitions-Multiyear",
+   "start": 90.47
+  },
+  {
+   "titel": "Termine",
+   "start": 106.78
+  },
+  {
+   "titel": "Aktie",
+   "start": 120.5
+  },
+  {
+   "titel": "Ende",
+   "start": 135.48,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Carsten Breuer – Foto: Arlington National Cemetery, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Germany_Chief_of_Defense_Gen._Carsten_Breuer_Participates_in_a_Public_Wreath-Laying_Ceremony_at_the_Tomb_of_the_Unknown_Soldier_-_52791770623_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Adam Smith – Foto: PRESIDENT OF UKRAINE VOLODYMYR ZELENSKYY Official…, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:%D0%97%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8_%D0%B7_%D0%B4%D0%B5%D0%BB%D0%B5%D0%B3%D0%B0%D1%86%D1%96%D1%94%D1%8E_%D0%9F%D0%B0%D0%BB%D0%B0%D1%82%D0%B8_%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%B8%D0%BA%D1%96%D0%B2_%D0%9A%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D1%83_%D0%A1%D0%A8%D0%90_%D1%83_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_11_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Endspurt bei Beschaffungsvorlagen – Foto: Jörg Braukmann, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Trump droht mit Ukraine-Hilfestopp – Foto: Daniel Schwen, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:White_House_lawn.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "PGZ baut 155-mm-Fertigung aus – Foto: Capt. Thomas McCarty, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:DM125_155mm_smoke_artillery_shells_by_Rheinmetall_-_German_Army_-_Dynamic_Front_25.webp",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "NDAA-Kompromiss mit Munitions-Multiyear – Foto: Martin Falbisoner, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}
