@@ -1,0 +1,92 @@
+{
+ "format": 1,
+ "tag": "2026-12-18",
+ "datumText": "Freitag, 18. Dezember 2026",
+ "erstellt": "2026-12-18T05:20:47.082Z",
+ "dauer": 139.35,
+ "video": "lagebild.mp4",
+ "videoBytes": 15433942,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1655967,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Bundeswehr ruft 155-mm-Munition ab",
+  "Elbit und Diehl: Raketenartillerie",
+  "Ausschuss stoppt Rheinmetall-Wechsellader",
+  "Russland überzieht Militäretat",
+  "EU und Ukraine: Rüstungspartnerschaft"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Bundeswehr ruft 155-mm-Munition ab",
+   "start": 13.03
+  },
+  {
+   "titel": "Elbit und Diehl: Raketenartillerie",
+   "start": 32.48
+  },
+  {
+   "titel": "Ausschuss stoppt Rheinmetall-Wechsellader",
+   "start": 48.66
+  },
+  {
+   "titel": "Russland überzieht Militäretat",
+   "start": 64.02
+  },
+  {
+   "titel": "EU und Ukraine: Rüstungspartnerschaft",
+   "start": 85.2
+  },
+  {
+   "titel": "Termine",
+   "start": 103.47
+  },
+  {
+   "titel": "Aktie",
+   "start": 122.7
+  },
+  {
+   "titel": "Ende",
+   "start": 134.72,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Andrei Belousov – Foto: Ministry of Defence, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Belousov-HR.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Andrius Kubilius – Foto: European Commission Audiovisual Service, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Kubilius_EC_Portrait_2024.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Bundeswehr ruft 155-mm-Munition ab – Foto: United States Army, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Artillery_ammunition_in_the_Vosges.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Elbit und Diehl: Raketenartillerie – Foto: Ministerie van Defensie, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:PULS_MLRS_Landmacht_1.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Ausschuss stoppt Rheinmetall-Wechsellader – Foto: Jörg Braukmann, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "EU und Ukraine: Rüstungspartnerschaft – Foto: EmDee, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

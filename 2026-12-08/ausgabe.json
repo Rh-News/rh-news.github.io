@@ -1,0 +1,61 @@
+{
+ "format": 1,
+ "tag": "2026-12-08",
+ "datumText": "Dienstag, 8. Dezember 2026",
+ "erstellt": "2026-12-08T05:20:37.007Z",
+ "dauer": 150.85,
+ "video": "lagebild.mp4",
+ "videoBytes": 16077811,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1793933,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "14 neue 25-Mio-Vorlagen vor Jahresende",
+  "Pentagon-Entwurf: Ukraine-Hilfe-Stopp bei Shutdown",
+  "Rheinmetall zeigt FlaRakPanzer IRIS-T SLS",
+  "Bundeswehr ruft 16 Role-2B-Einrichtungen ab",
+  "Elbit: Rekord-Auftragsbestand, PULS-Aufträge"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "14 neue 25-Mio-Vorlagen vor Jahresende",
+   "start": 12.07
+  },
+  {
+   "titel": "Pentagon-Entwurf: Ukraine-Hilfe-Stopp bei Shutdown",
+   "start": 36.2
+  },
+  {
+   "titel": "Rheinmetall zeigt FlaRakPanzer IRIS-T SLS",
+   "start": 55.42
+  },
+  {
+   "titel": "Bundeswehr ruft 16 Role-2B-Einrichtungen ab",
+   "start": 76.12
+  },
+  {
+   "titel": "Elbit: Rekord-Auftragsbestand, PULS-Aufträge",
+   "start": 96.17
+  },
+  {
+   "titel": "Termine",
+   "start": 116.34
+  },
+  {
+   "titel": "Aktie",
+   "start": 130.09
+  },
+  {
+   "titel": "Ende",
+   "start": 146.53,
+   "zeigen": false
+  }
+ ],
+ "nachweise": []
+}

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+ <channel>
+  <title>Lagebild W&amp;A</title>
+  <link>https://rh-news.github.io/</link>
+  <atom:link href="https://rh-news.github.io/podcast.xml" rel="self" type="application/rss+xml"/>
+  <description>Tägliche Kurzfassung des News-Briefings W&amp;A (automatisch erstellt). Folgen werden 30 Tage aufbewahrt.</description>
+  <language>de-de</language>
+  <itunes:block>Yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="News"/>
+  <item>
+   <title>Lagebild W&amp;A – Samstag, 19. Dezember 2026</title>
+   <description>SMArt155: Rahmenvertrag mit GIWS · Diehl: EXTRA-Raketen für die Artillerie · Bund kauft 50 % an KNDS · EU stoppt Glyzerin-Export nach Russland · Lettland bestellt 155 mm bei ZVS</description>
+   <link>https://rh-news.github.io/2026-12-19/</link>
+   <guid isPermaLink="false">lagebild-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 05:24:41 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-19/lagebild.mp3" length="1934421" type="audio/mpeg"/>
+   <itunes:duration>2:43</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-19/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Freitag, 18. Dezember 2026</title>
+   <description>Bundeswehr ruft 155-mm-Munition ab · Elbit und Diehl: Raketenartillerie · Ausschuss stoppt Rheinmetall-Wechsellader · Russland überzieht Militäretat · EU und Ukraine: Rüstungspartnerschaft</description>
+   <link>https://rh-news.github.io/2026-12-18/</link>
+   <guid isPermaLink="false">lagebild-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 05:20:47 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-18/lagebild.mp3" length="1655967" type="audio/mpeg"/>
+   <itunes:duration>2:19</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-18/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Donnerstag, 17. Dezember 2026</title>
+   <description>Haushaltsausschuss gibt 15 Vorhaben frei · Skyranger-35-Auftrag eines ungenannten Kunden · Frankreich will MGCS beenden · Freyja-Koalition mit 13 Staaten · Helsing meldet HX-2-Auslieferung</description>
+   <link>https://rh-news.github.io/2026-12-17/</link>
+   <guid isPermaLink="false">lagebild-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 05:21:39 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-17/lagebild.mp3" length="1710044" type="audio/mpeg"/>
+   <itunes:duration>2:24</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-17/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Mittwoch, 16. Dezember 2026</title>
+   <description>NSPA bestellt GEM-T für 2,42 Mrd. € · Bulgarien kauft 57 CAESAR-Haubitzen · Estland: 27 Mrd. € für Luftabwehr und Mörser · Angriff auf Pulverwerk Perm gemeldet · Drohnen-Debatte: Wie viel Artillerie bleibt?</description>
+   <link>https://rh-news.github.io/2026-12-16/</link>
+   <guid isPermaLink="false">lagebild-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 05:22:41 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-16/lagebild.mp3" length="1975391" type="audio/mpeg"/>
+   <itunes:duration>2:46</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-16/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Dienstag, 15. Dezember 2026</title>
+   <description>Haushaltsausschuss: 17 Vorhaben · Kubilius: Luftabwehr zu langsam · GEM-T: 30 % Vorkasse bei 2,4 Mrd. € · Auch NASAMS-Raketen verzögert · TNT-Versorgung hängt an wenigen Werken</description>
+   <link>https://rh-news.github.io/2026-12-15/</link>
+   <guid isPermaLink="false">lagebild-2026-12-15</guid>
+   <pubDate>Tue, 15 Dec 2026 05:22:57 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-15/lagebild.mp3" length="1693147" type="audio/mpeg"/>
+   <itunes:duration>2:22</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-15/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Montag, 14. Dezember 2026</title>
+   <description>Explosion im Sprengstoffwerk Prva Iskra · Polen will Abschüsse über der Ukraine · Selenskyj fordert Abfangraketen · Ukraine trifft russische Zulieferwerke · US-Senat wendet Shutdown ab</description>
+   <link>https://rh-news.github.io/2026-12-14/</link>
+   <guid isPermaLink="false">lagebild-2026-12-14</guid>
+   <pubDate>Mon, 14 Dec 2026 05:25:56 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-14/lagebild.mp3" length="2228559" type="audio/mpeg"/>
+   <itunes:duration>3:07</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-14/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Sonntag, 13. Dezember 2026</title>
+   <description>Explosion im Sprengstoffwerk Prva Iskra · Waffenruhen zum Jahreswechsel angekündigt · Belgiens Regierung tritt zurück · Über 8.000 Drohnen in einer Woche · Leonardo stockt bei Avio auf 29,9 % auf</description>
+   <link>https://rh-news.github.io/2026-12-13/</link>
+   <guid isPermaLink="false">lagebild-2026-12-13</guid>
+   <pubDate>Sun, 13 Dec 2026 05:20:28 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-13/lagebild.mp3" length="1929039" type="audio/mpeg"/>
+   <itunes:duration>2:42</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-13/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Samstag, 12. Dezember 2026</title>
+   <description>Bundeswehr plant Paket über 8 Mrd. € · CSG baut RDX-Sprengstoffwerk in Estland · Russland plant 2027 mehr Jet-Drohnen · BDSV: Flächenrecht bremst neue Werke · Evonik plant Anlage für Raketentreibstoff</description>
+   <link>https://rh-news.github.io/2026-12-12/</link>
+   <guid isPermaLink="false">lagebild-2026-12-12</guid>
+   <pubDate>Sat, 12 Dec 2026 05:20:09 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-12/lagebild.mp3" length="1709596" type="audio/mpeg"/>
+   <itunes:duration>2:24</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-12/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Freitag, 11. Dezember 2026</title>
+   <description>Haushaltsausschuss billigt sieben Vorhaben · Rheinmetall zeigt Boxer-Flugabwehrpanzer · 16 Ballistikraketen auf Kyjiw und Dnipro · EU-Haushaltsgipfel auf Januar vertagt · Kaliningrad: Putin kündigt Verstärkung an</description>
+   <link>https://rh-news.github.io/2026-12-11/</link>
+   <guid isPermaLink="false">lagebild-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 05:22:43 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-11/lagebild.mp3" length="1695706" type="audio/mpeg"/>
+   <itunes:duration>2:23</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-11/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Donnerstag, 10. Dezember 2026</title>
+   <description>US-Haushaltsfrist: CR und NDAA · Bundeswehr: 150 neue Verbände bis 2029 · Ukraine: Sprengstoffmangel · Griechenland zahlt nicht mehr in PURL ein · Frankreich: Mirage-Jets und Aster für Kiew</description>
+   <link>https://rh-news.github.io/2026-12-10/</link>
+   <guid isPermaLink="false">lagebild-2026-12-10</guid>
+   <pubDate>Thu, 10 Dec 2026 05:21:56 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-10/lagebild.mp3" length="1645907" type="audio/mpeg"/>
+   <itunes:duration>2:19</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-10/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Mittwoch, 9. Dezember 2026</title>
+   <description>Heeresflugabwehr wieder aufgestellt · Endspurt bei Beschaffungsvorlagen · Trump droht mit Ukraine-Hilfestopp · PGZ baut 155-mm-Fertigung aus · NDAA-Kompromiss mit Munitions-Multiyear</description>
+   <link>https://rh-news.github.io/2026-12-09/</link>
+   <guid isPermaLink="false">lagebild-2026-12-09</guid>
+   <pubDate>Wed, 09 Dec 2026 05:22:07 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-09/lagebild.mp3" length="1662512" type="audio/mpeg"/>
+   <itunes:duration>2:20</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-09/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Dienstag, 8. Dezember 2026</title>
+   <description>14 neue 25-Mio-Vorlagen vor Jahresende · Pentagon-Entwurf: Ukraine-Hilfe-Stopp bei Shutdown · Rheinmetall zeigt FlaRakPanzer IRIS-T SLS · Bundeswehr ruft 16 Role-2B-Einrichtungen ab · Elbit: Rekord-Auftragsbestand, PULS-Aufträge</description>
+   <link>https://rh-news.github.io/2026-12-08/</link>
+   <guid isPermaLink="false">lagebild-2026-12-08</guid>
+   <pubDate>Tue, 08 Dec 2026 05:20:37 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-08/lagebild.mp3" length="1793933" type="audio/mpeg"/>
+   <itunes:duration>2:31</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-08/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Lagebild W&amp;A – Montag, 7. Dezember 2026</title>
+   <description>EU zahlt Frankreich erste SAFE-Rate · SIPRI Top 100: Rheinmetall auf Rang 16 · Destinus: Ruta Block 2 bis Jahresende · JASSM ACE GL: Rheinmetall/Diehl mögliche Partner · Ukraine fängt 80 % der Jet-Drohnen ab</description>
+   <link>https://rh-news.github.io/2026-12-07/</link>
+   <guid isPermaLink="false">lagebild-2026-12-07</guid>
+   <pubDate>Mon, 07 Dec 2026 17:45:11 GMT</pubDate>
+   <enclosure url="https://rh-news.github.io/2026-12-07/lagebild.mp3" length="1720311" type="audio/mpeg"/>
+   <itunes:duration>2:25</itunes:duration>
+   <podcast:chapters url="https://rh-news.github.io/2026-12-07/kapitel.json" type="application/json+chapters"/>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

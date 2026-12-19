@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "tag": "2026-12-17",
+ "datumText": "Donnerstag, 17. Dezember 2026",
+ "erstellt": "2026-12-17T05:21:39.703Z",
+ "dauer": 143.85,
+ "video": "lagebild.mp4",
+ "videoBytes": 14236184,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1710044,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Haushaltsausschuss gibt 15 Vorhaben frei",
+  "Skyranger-35-Auftrag eines ungenannten Kunden",
+  "Frankreich will MGCS beenden",
+  "Freyja-Koalition mit 13 Staaten",
+  "Helsing meldet HX-2-Auslieferung"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Haushaltsausschuss gibt 15 Vorhaben frei",
+   "start": 13.03
+  },
+  {
+   "titel": "Skyranger-35-Auftrag eines ungenannten Kunden",
+   "start": 39.81
+  },
+  {
+   "titel": "Frankreich will MGCS beenden",
+   "start": 57.07
+  },
+  {
+   "titel": "Freyja-Koalition mit 13 Staaten",
+   "start": 78.85
+  },
+  {
+   "titel": "Helsing meldet HX-2-Auslieferung",
+   "start": 95.38
+  },
+  {
+   "titel": "Termine",
+   "start": 116.94
+  },
+  {
+   "titel": "Aktie",
+   "start": 127
+  },
+  {
+   "titel": "Ende",
+   "start": 139.28,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Haushaltsausschuss gibt 15 Vorhaben frei – Foto: Jörg Braukmann, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Skyranger-35-Auftrag eines ungenannten Kunden – Foto: Boevaya mashina, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Boxer_Skyranger_30_ILA-2022.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Frankreich will MGCS beenden – Foto: Daniel Steger (Lausanne,Switzerland), Wikimedia Commons, CC BY-SA 2.5",
+   "link": "https://commons.wikimedia.org/wiki/File:Leclerc-openphotonet_PICT6015.JPG",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Freyja-Koalition mit 13 Staaten – Foto: U.S. Marine Corps photo by Cpl. Tyler Andrews, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Patriot_missile_firing_during_Balikatan_2023.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

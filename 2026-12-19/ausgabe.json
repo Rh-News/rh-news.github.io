@@ -1,0 +1,87 @@
+{
+ "format": 1,
+ "tag": "2026-12-19",
+ "datumText": "Samstag, 19. Dezember 2026",
+ "erstellt": "2026-12-19T05:24:41.459Z",
+ "dauer": 162.55,
+ "video": "lagebild.mp4",
+ "videoBytes": 15662517,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1934421,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "SMArt155: Rahmenvertrag mit GIWS",
+  "Diehl: EXTRA-Raketen für die Artillerie",
+  "Bund kauft 50 % an KNDS",
+  "EU stoppt Glyzerin-Export nach Russland",
+  "Lettland bestellt 155 mm bei ZVS"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "SMArt155: Rahmenvertrag mit GIWS",
+   "start": 13.71
+  },
+  {
+   "titel": "Diehl: EXTRA-Raketen für die Artillerie",
+   "start": 39.36
+  },
+  {
+   "titel": "Bund kauft 50 % an KNDS",
+   "start": 61.54
+  },
+  {
+   "titel": "EU stoppt Glyzerin-Export nach Russland",
+   "start": 86.07
+  },
+  {
+   "titel": "Lettland bestellt 155 mm bei ZVS",
+   "start": 108.47
+  },
+  {
+   "titel": "Termine",
+   "start": 128.46
+  },
+  {
+   "titel": "Aktie",
+   "start": 138.3
+  },
+  {
+   "titel": "Ende",
+   "start": 157.62,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Boris Pistorius – Foto: Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2025-05-05_Unterzeichnung_des_Koalitionsvertrages_der_21._Wahlperiode_des_Bundestages_by_Sandro_Halank%E2%80%93036.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "SMArt155: Rahmenvertrag mit GIWS – Foto: M.begenat, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:SMArt_155_SubMunition_for_Artillery_2_cutaway.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Diehl: EXTRA-Raketen für die Artillerie – Foto: Fabien Tremoulinas, Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:EuroPuls_mock-up.png",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "EU stoppt Glyzerin-Export nach Russland – Foto: Adam Rędzikowski, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:KMnO4_and_glycerol.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Lettland bestellt 155 mm bei ZVS – Foto: U.S. Army USArmyEURAF by Staff Sgt. Michael Gresso, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:British_Soldier_loads_the_155_mm_shell_before_firing_(6639238).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}
