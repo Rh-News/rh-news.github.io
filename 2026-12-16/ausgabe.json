@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "tag": "2026-12-16",
+ "datumText": "Mittwoch, 16. Dezember 2026",
+ "erstellt": "2026-12-16T05:22:41.594Z",
+ "dauer": 165.95,
+ "video": "lagebild.mp4",
+ "videoBytes": 16386728,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1975391,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "NSPA bestellt GEM-T für 2,42 Mrd. €",
+  "Bulgarien kauft 57 CAESAR-Haubitzen",
+  "Estland: 27 Mrd. € für Luftabwehr und Mörser",
+  "Angriff auf Pulverwerk Perm gemeldet",
+  "Drohnen-Debatte: Wie viel Artillerie bleibt?"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "NSPA bestellt GEM-T für 2,42 Mrd. €",
+   "start": 12.79
+  },
+  {
+   "titel": "Bulgarien kauft 57 CAESAR-Haubitzen",
+   "start": 41.41
+  },
+  {
+   "titel": "Estland: 27 Mrd. € für Luftabwehr und Mörser",
+   "start": 63.68
+  },
+  {
+   "titel": "Angriff auf Pulverwerk Perm gemeldet",
+   "start": 87.14
+  },
+  {
+   "titel": "Drohnen-Debatte: Wie viel Artillerie bleibt?",
+   "start": 105.7
+  },
+  {
+   "titel": "Termine",
+   "start": 127.58
+  },
+  {
+   "titel": "Aktie",
+   "start": 144.48
+  },
+  {
+   "titel": "Ende",
+   "start": 161.45,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "NSPA bestellt GEM-T für 2,42 Mrd. € – Foto: U.S. Marine Corps photo by Cpl. Tyler Andrews, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Patriot_missile_firing_during_Balikatan_2023.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Bulgarien kauft 57 CAESAR-Haubitzen – Foto: Служба зв’язків з громадськістю 199 навчального ц…, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Nexter_caesar_8x8_ukraine_dshv_03.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Estland: 27 Mrd. € für Luftabwehr und Mörser – Foto: U.S. Army USArmyEURAF by Spc. Christian Cote, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Estonian_Soldiers_Perform_Cold_Load_Training_(6629032).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Drohnen-Debatte: Wie viel Artillerie bleibt? – Foto: АрміяInform, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:UA_military_FPV_drones_04.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

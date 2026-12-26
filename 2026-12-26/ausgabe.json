@@ -1,0 +1,87 @@
+{
+ "format": 1,
+ "tag": "2026-12-26",
+ "datumText": "Samstag, 26. Dezember 2026",
+ "erstellt": "2026-12-26T05:21:07.922Z",
+ "dauer": 144.7,
+ "video": "lagebild.mp4",
+ "videoBytes": 15064106,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1720196,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Sabotagewarnung für Rüstungswerke",
+  "Heer baut Heeresflugabwehr wieder auf",
+  "Trump: Patriot-Raketen für die Ukraine",
+  "Finnland: Ch-101 nahe Munitionsdepot",
+  "Waffenruhe endet, Kiew beschossen"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Sabotagewarnung für Rüstungswerke",
+   "start": 13.99
+  },
+  {
+   "titel": "Heer baut Heeresflugabwehr wieder auf",
+   "start": 38.48
+  },
+  {
+   "titel": "Trump: Patriot-Raketen für die Ukraine",
+   "start": 60.37
+  },
+  {
+   "titel": "Finnland: Ch-101 nahe Munitionsdepot",
+   "start": 76.89
+  },
+  {
+   "titel": "Waffenruhe endet, Kiew beschossen",
+   "start": 96.19
+  },
+  {
+   "titel": "Termine",
+   "start": 115.66
+  },
+  {
+   "titel": "Aktie",
+   "start": 127.36
+  },
+  {
+   "titel": "Ende",
+   "start": 140.3,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Alexander Stubb – Foto: FinnishGovernment, Wikimedia Commons, CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Tasavallan_presidentin_virkaanastujaiset_1.3.2024_-_43_(cropped_2).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Sabotagewarnung für Rüstungswerke – Foto: Flamenc, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Herstal_-_Entr%C3%A9e_FN.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Heer baut Heeresflugabwehr wieder auf – Foto: Matti Blume, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Iris-T_SLM,_ILA_2024,_Schoenefeld_(ILA45484).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Finnland: Ch-101 nahe Munitionsdepot – Foto: Командування Повітряних Сил ЗСУ / Air Force Comma…, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Russian_Kh-101_missile_shot_in_Vinnytsia_Oblast,_2023-01-26_(05).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Waffenruhe endet, Kiew beschossen – Foto: State Emergency Service of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Houses_in_Kyiv_after_Russian_shelling,_28_April_2022_(02).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

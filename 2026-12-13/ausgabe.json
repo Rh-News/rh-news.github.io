@@ -1,0 +1,77 @@
+{
+ "format": 1,
+ "tag": "2026-12-13",
+ "datumText": "Sonntag, 13. Dezember 2026",
+ "erstellt": "2026-12-13T05:20:28.535Z",
+ "dauer": 162.1,
+ "video": "lagebild.mp4",
+ "videoBytes": 16266808,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1929039,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Explosion im Sprengstoffwerk Prva Iskra",
+  "Waffenruhen zum Jahreswechsel angekündigt",
+  "Belgiens Regierung tritt zurück",
+  "Über 8.000 Drohnen in einer Woche",
+  "Leonardo stockt bei Avio auf 29,9 % auf"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Explosion im Sprengstoffwerk Prva Iskra",
+   "start": 12.83
+  },
+  {
+   "titel": "Waffenruhen zum Jahreswechsel angekündigt",
+   "start": 33.6
+  },
+  {
+   "titel": "Belgiens Regierung tritt zurück",
+   "start": 58.79
+  },
+  {
+   "titel": "Über 8.000 Drohnen in einer Woche",
+   "start": 79.89
+  },
+  {
+   "titel": "Leonardo stockt bei Avio auf 29,9 % auf",
+   "start": 104.03
+  },
+  {
+   "titel": "Termine",
+   "start": 122.21
+  },
+  {
+   "titel": "Aktie",
+   "start": 139.36
+  },
+  {
+   "titel": "Ende",
+   "start": 157.69,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Bart De Wever – Foto: Dati Bendo, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Belgian_Prime_Minister_Bart_De_Wever_(head_%2B_shoulders).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Explosion im Sprengstoffwerk Prva Iskra – Foto: Bjoertvedt, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Über 8.000 Drohnen in einer Woche – Foto: Звезда (Public domain), Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Geran_drones_stored_near_Tsymbulova.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

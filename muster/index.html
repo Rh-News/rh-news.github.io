@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lagebild W&amp;A – Musterseite</title>
+<style>
+  :root { --navy:#000824; --blau1:#00213d; --blau2:#00406e; --blau3:#0f72b5; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:#05070d; color:#fff;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .wrap { min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:12px; }
+  .stage { position:relative; height:min(86vh, 1280px); aspect-ratio:9/16; border-radius:18px; overflow:hidden;
+    box-shadow:0 10px 40px rgba(0,0,0,.6); background:var(--navy); }
+  canvas { width:100%; height:100%; display:block; }
+  .start { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+    background:rgba(0,8,36,.55); cursor:pointer; border:0; color:#fff; font:inherit; width:100%; }
+  .start .knopf { width:96px; height:96px; border-radius:50%; background:var(--blau3); display:flex; align-items:center; justify-content:center;
+    box-shadow:0 0 0 10px rgba(15,114,181,.25); }
+  .start .knopf::after { content:""; border-left:30px solid #fff; border-top:19px solid transparent; border-bottom:19px solid transparent; margin-left:8px; }
+  .start span { font-size:18px; letter-spacing:.04em; }
+  .tipp { position:absolute; inset:0; cursor:pointer; -webkit-tap-highlight-color:transparent; touch-action:manipulation; user-select:none; }
+  .zeichen { position:absolute; top:50%; width:88px; height:88px; margin-top:-44px; border-radius:50%; background:rgba(0,8,36,.6);
+    display:flex; align-items:center; justify-content:center; opacity:0; transition:opacity .35s; pointer-events:none; }
+  .zeichen.an { opacity:1; transition:none; }
+  .zeichen.dauer { opacity:1; }
+  .zeichen svg { width:40px; height:40px; fill:#fff; }
+  #z-mitte { left:50%; margin-left:-44px; } #z-links, #z-spul-links { left:8%; } #z-rechts, #z-spul-rechts { right:8%; }
+  .zeichen.spul { flex-direction:column; gap:0; } .zeichen.spul svg { width:34px; height:34px; } .zeichen.spul b { font-size:15px; line-height:1; }
+  /* Videofläche nie markieren, kein Kontextmenü/Lupe bei langem Druck, kein Ziehen */
+  .stage, .stage * { -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; -webkit-user-drag:none; }
+  .tipp { touch-action:none; }
+  .hinweis { font-size:12px; color:#7d90a6; max-width:520px; text-align:center; line-height:1.45; }
+  @media (max-width:600px) { .wrap { padding:0; gap:10px; } .stage { height:auto; width:100vw; border-radius:0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="stage">
+    <canvas id="c" width="1080" height="1920"></canvas>
+    <div class="tipp" id="tipp" aria-label="Wiedergabe steuern"></div>
+    <div class="zeichen" id="z-links"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></div>
+    <div class="zeichen" id="z-mitte"><svg viewBox="0 0 24 24"><path id="z-mitte-pfad" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></div>
+    <div class="zeichen" id="z-rechts"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></div>
+    <div class="zeichen spul" id="z-spul-links"><svg viewBox="0 0 24 24"><path d="M12 5v14L3 12zM21 5v14l-9-7z"/></svg><b>2×</b></div>
+    <div class="zeichen spul" id="z-spul-rechts"><svg viewBox="0 0 24 24"><path d="M12 5v14l9-7zM3 5v14l9-7z"/></svg><b>2×</b></div>
+    <button class="start" id="start"><div class="knopf"></div><span>Musterausgabe abspielen</span></button>
+  </div>
+  <p class="hinweis">Tippen: Mitte = Pause/Weiter · rechts = nächste Meldung · links = Anfang der Meldung (in den ersten 3 Sekunden: vorige Meldung).
+    Gedrückt halten: links = zurückspulen, rechts = vorspulen (2×).
+    Am PC auch Leertaste und Pfeiltasten.</p>
+  <p class="hinweis">Musterseite. Inhalte aus dem News-Briefing-Archiv vom 4.–6.12.2026, nicht neu geprüft.
+    Weltkarte: Natural Earth (gemeinfrei). Personenfoto: Sandro Halank, Wikimedia Commons, CC BY-SA 4.0.</p>
+</div>
+
+<script src="lib/d3.min.js"></script>
+<script src="lib/topojson-client.min.js"></script>
+<script src="lib/world.js"></script>
+<script src="drehbuch.js"></script>
+<script src="audio/zeiten.js"></script>
+<script>
+"use strict";
+// ---------- Grundlagen ----------
+const DB = window.DREHBUCH;
+const DEBUG = new URLSearchParams(location.search).get("debug");
+const W = 720, H = 1280, SK = 1.5;           // logische Größe; Canvas = 1080×1920
+const cv = document.getElementById("c"), ctx = cv.getContext("2d");
+const FLUG = 1.8, PAUSE = 0.45;              // Sekunden Kameraflug / Pause zwischen Abschnitten
+const CX = W / 2, CY = 560, R0 = 290;
+
+const LAND = topojson.feature(WORLD, WORLD.objects.countries);
+const GRENZEN = topojson.mesh(WORLD, WORLD.objects.countries, (a, b) => a !== b);
+const LAENDER = new Map(LAND.features.map(f => [String(f.id), f]));
+const NETZ = d3.geoGraticule10();
+const proj = d3.geoOrthographic().translate([CX, CY]).clipAngle(90).precision(0.6);
+const pfad = d3.geoPath(proj, ctx);
+
+const BILDER = {};
+for (const a of DB.abschnitte) if (a.person) { const im = new Image(); im.src = a.person.bild; BILDER[a.id] = im; }
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeIO = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const easeOut = t => 1 - Math.pow(1 - t, 3);
+const easeBack = t => { const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+
+// ---------- Zeitachse ----------
+let dauer = [], beginn = [], gesamt = 0;
+// Zeiten kommen aus audio/zeiten.js (Sprungmarken der durchgehenden Vertonung).
+// Der Kameraflug beginnt kurz vor dem gesprochenen Abschnitt, also in der Sprechpause.
+function zeitachse(z) {
+  beginn = DB.abschnitte.map((a, i) => i === 0 ? 0 : Math.max(0, z[a.id] - 0.4));
+  gesamt = z._dauer + 1.5;
+  dauer = beginn.map((b, i) => (i + 1 < beginn.length ? beginn[i + 1] : gesamt) - b);
+}
+function abschnittBei(t) {
+  for (let i = dauer.length - 1; i >= 0; i--) if (t >= beginn[i]) return i;
+  return 0;
+}
+
+// ---------- Kamera ----------
+function kamera(i, lt) {
+  const a = DB.abschnitte[i], z = a.ziel, d = dauer[i];
+  let k = { lon: z.lon, lat: z.lat, zoom: z.zoom };
+  if (a.szene === "intro") k = { lon: z.lon - (d - lt) * 5, lat: z.lat, zoom: z.zoom };
+  else if (a.szene === "ende") k = { lon: z.lon + Math.max(0, lt - FLUG) * 6, lat: z.lat, zoom: z.zoom };
+  else k.zoom *= 1 + 0.07 * clamp((lt - FLUG) / Math.max(1, d - FLUG));   // langsames Heranfahren
+  if (i === 0 || lt >= FLUG) return k;
+  const v = kamera(i - 1, dauer[i - 1]);
+  const e = easeIO(clamp(lt / FLUG));
+  const dist = d3.geoDistance([v.lon, v.lat], [k.lon, k.lat]);
+  const [lon, lat] = d3.geoInterpolate([v.lon, v.lat], [k.lon, k.lat])(e);
+  const hop = Math.min(1.3, dist * 2.4);
+  const zoom = Math.exp(lerp(Math.log(v.zoom), Math.log(k.zoom), e) - hop * Math.sin(Math.PI * e));
+  return { lon, lat, zoom };
+}
+
+// ---------- Zeichenhilfen ----------
+function sichtbar(lonlat) { const r = proj.rotate(); return d3.geoDistance(lonlat, [-r[0], -r[1]]) < Math.PI / 2 - 0.02; }
+function P(lonlat) { return proj(lonlat); }
+function rrect(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+function text(s, x, y, { size = 20, weight = 400, color = "#fff", align = "left", base = "alphabetic", halo = 0, spacing = 0 } = {}) {
+  ctx.font = `${weight} ${size}px "Segoe UI", Roboto, Arial, sans-serif`;
+  ctx.textAlign = align; ctx.textBaseline = base;
+  if (spacing) ctx.letterSpacing = spacing + "px";
+  if (halo) { ctx.lineWidth = halo; ctx.strokeStyle = "rgba(0,8,36,.85)"; ctx.lineJoin = "round"; ctx.strokeText(s, x, y); }
+  ctx.fillStyle = color; ctx.fillText(s, x, y);
+  ctx.letterSpacing = "0px";
+}
+function umbruch(s, maxW, size, weight) {
+  ctx.font = `${weight} ${size}px "Segoe UI", Roboto, Arial, sans-serif`;
+  const w = s.split(" "), z = []; let l = "";
+  for (const x of w) { const t = l ? l + " " + x : x; if (ctx.measureText(t).width > maxW && l) { z.push(l); l = x; } else l = t; }
+  if (l) z.push(l); return z;
+}
+function ortsmarke(lonlat, name, alpha = 1) {
+  if (!sichtbar(lonlat)) return;
+  const [x, y] = P(lonlat);
+  ctx.globalAlpha = alpha;
+  ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(x, y, 5, 0, 7); ctx.fill();
+  if (name) text(name, x + 12, y - 10, { size: 19, weight: 600, halo: 5 });
+  ctx.globalAlpha = 1;
+}
+function pulsring(x, y, t, farbe = "255,255,255") {
+  for (let k = 0; k < 3; k++) {
+    const f = ((t * 0.7 + k / 3) % 1);
+    ctx.strokeStyle = `rgba(${farbe},${0.55 * (1 - f)})`; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.arc(x, y, 8 + f * 46, 0, 7); ctx.stroke();
+  }
+}
+
+// ---------- Globus ----------
+function globus(k, landId, t) {
+  proj.rotate([-k.lon, -k.lat, 0]).scale(R0 * k.zoom);
+  const r = proj.scale();
+  // Hintergrund
+  const bg = ctx.createLinearGradient(0, 0, 0, H);
+  bg.addColorStop(0, "#00102e"); bg.addColorStop(1, "#000514");
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+  // Atmosphäre
+  const at = ctx.createRadialGradient(CX, CY, r * 0.95, CX, CY, r * 1.12);
+  at.addColorStop(0, "rgba(15,114,181,.45)"); at.addColorStop(1, "rgba(15,114,181,0)");
+  ctx.fillStyle = at; ctx.beginPath(); ctx.arc(CX, CY, r * 1.12, 0, 7); ctx.fill();
+  // Ozean
+  const oz = ctx.createRadialGradient(CX - r * .3, CY - r * .35, r * .1, CX, CY, r);
+  oz.addColorStop(0, "#0a3a6b"); oz.addColorStop(1, "#021634");
+  ctx.fillStyle = oz; ctx.beginPath(); pfad({ type: "Sphere" }); ctx.fill();
+  ctx.strokeStyle = "rgba(255,255,255,.06)"; ctx.lineWidth = 1; ctx.beginPath(); pfad(NETZ); ctx.stroke();
+  // Land
+  ctx.fillStyle = "#1d5a8f"; ctx.beginPath(); pfad(LAND); ctx.fill();
+  if (landId && LAENDER.has(landId)) {
+    ctx.fillStyle = `rgba(78,170,235,${0.55 + 0.15 * Math.sin(t * 3)})`;
+    ctx.beginPath(); pfad(LAENDER.get(landId)); ctx.fill();
+  }
+  ctx.strokeStyle = "rgba(200,225,255,.35)"; ctx.lineWidth = 0.8; ctx.beginPath(); pfad(GRENZEN); ctx.stroke();
+}
+
+// ---------- Kopf, Fortschritt, Infokarte ----------
+function kopf(t) {
+  const n = DB.abschnitte.length, gap = 6, x0 = 28, bw = (W - 2 * x0 - gap * (n - 1)) / n;
+  for (let i = 0; i < n; i++) {
+    const f = clamp((t - beginn[i]) / dauer[i]);
+    ctx.fillStyle = "rgba(255,255,255,.25)"; rrect(x0 + i * (bw + gap), 22, bw, 5, 3); ctx.fill();
+    ctx.fillStyle = "#fff"; rrect(x0 + i * (bw + gap), 22, bw * f, 5, 3); ctx.fill();
+  }
+  text("LAGEBILD · WEAPON & AMMUNITION", 28, 62, { size: 17, weight: 700, color: "rgba(255,255,255,.9)", spacing: 1.5 });
+  text(DB.datum, 28, 86, { size: 15, color: "rgba(255,255,255,.6)" });
+}
+const AMPEL = { gruen: ["#2f9e44", "bestätigt"], gelb: ["#f2b705", "teilweise bestätigt"], rot: ["#e03131", "unbestätigt"] };
+function infokarte(a, st) {
+  const e = easeOut(clamp((st - 0.1) / 0.6));
+  if (e <= 0) return;
+  const x = 28, w = W - 56;
+  const zl = umbruch(a.titel, w - 48, 31, 700).slice(0, 2);
+  const h = 150 + zl.length * 37 + a.fakten.length * 30, y = H - h - 34 + (1 - e) * 80;
+  ctx.globalAlpha = e;
+  ctx.shadowColor = "rgba(0,0,0,.35)"; ctx.shadowBlur = 24;
+  ctx.fillStyle = "#ffffff"; rrect(x, y, w, h, 22); ctx.fill(); ctx.shadowBlur = 0;
+  // Kategorie
+  ctx.font = `700 17px "Segoe UI", Arial`; ctx.letterSpacing = "1px";
+  const kw = ctx.measureText(a.kategorie.toUpperCase()).width + 26; ctx.letterSpacing = "0px";
+  ctx.fillStyle = "#0f72b5"; rrect(x + 24, y + 22, kw, 32, 16); ctx.fill();
+  text(a.kategorie.toUpperCase(), x + 24 + kw / 2, y + 44, { size: 17, weight: 700, align: "center", spacing: 1 });
+  // Ampel
+  const [farbe, wort] = AMPEL[a.ampel] || AMPEL.gelb;
+  ctx.fillStyle = farbe; ctx.beginPath(); ctx.arc(x + kw + 48, y + 38, 8, 0, 7); ctx.fill();
+  text(wort, x + kw + 62, y + 44, { size: 17, color: "#4a5a6a" });
+  // Ort + Titel
+  text(a.ort.name, x + 24, y + 86, { size: 18, color: "#5c6b7a", weight: 600 });
+  zl.forEach((l, i) => text(l, x + 24, y + 124 + i * 37, { size: 31, weight: 700, color: "#000824" }));
+  // Fakten
+  const fy = y + 124 + zl.length * 37 + 10;
+  a.fakten.forEach((f, i) => {
+    const fe = clamp((st - 0.9 - i * 0.5) / 0.4); if (fe <= 0) return;
+    ctx.globalAlpha = e * fe;
+    ctx.fillStyle = "#0f72b5"; ctx.beginPath(); ctx.arc(x + 32, fy + i * 30 - 7, 4, 0, 7); ctx.fill();
+    text(f, x + 46, fy + i * 30, { size: 20, color: "#00406e", weight: 500 });
+  });
+  ctx.globalAlpha = 1;
+}
+
+// ---------- Szenen ----------
+const SZENEN = {
+  intro(a, lt, d) {
+    const e = easeOut(clamp(lt / 0.8));
+    ctx.globalAlpha = e;
+    text("Guten Morgen.", 40, 1000, { size: 44, weight: 700 });
+    text("Die Lage in drei Punkten", 40, 1040, { size: 22, color: "rgba(255,255,255,.7)" });
+    a.punkte.forEach((p, i) => {
+      const f = easeOut(clamp((lt - 2.2 - i * 1.6) / 0.5)); if (f <= 0) return;
+      ctx.globalAlpha = f;
+      const y = 1095 + i * 52 + (1 - f) * 20;
+      ctx.fillStyle = "#0f72b5"; ctx.beginPath(); ctx.arc(56, y - 8, 16, 0, 7); ctx.fill();
+      text(String(i + 1), 56, y - 1, { size: 18, weight: 700, align: "center" });
+      text(p, 86, y, { size: 23, weight: 600 });
+    });
+    ctx.globalAlpha = 1;
+  },
+
+  auftrag(a, lt, d) {
+    const st = lt - FLUG, ort = [a.ort.lon, a.ort.lat];
+    if (!sichtbar(ort)) return;
+    const [x, y] = P(ort);
+    pulsring(x, y, lt);
+    if (st < 0) { ortsmarke(ort, null); return; }
+    // Vertrag fällt herein
+    const ef = easeBack(clamp(st / 0.7));
+    const dx = x - 150, dy = y - 330 + (1 - ef) * -200;
+    ctx.globalAlpha = clamp(st / 0.3);
+    ctx.shadowColor = "rgba(0,0,0,.4)"; ctx.shadowBlur = 16;
+    ctx.fillStyle = "#fff"; rrect(dx, dy, 110, 140, 8); ctx.fill(); ctx.shadowBlur = 0;
+    ctx.fillStyle = "#00406e"; ctx.fillRect(dx + 14, dy + 16, 60, 8);
+    ctx.fillStyle = "#c5d3e0"; for (let i = 0; i < 6; i++) ctx.fillRect(dx + 14, dy + 36 + i * 13, i % 3 === 2 ? 50 : 82, 5);
+    text("Vertrag", dx + 55, dy + 130, { size: 13, color: "#5c6b7a", align: "center" });
+    ctx.globalAlpha = 1;
+    // Stempel
+    const es = clamp((st - 1.1) / 0.35);
+    if (es > 0) {
+      ctx.save(); ctx.translate(dx + 60, dy + 85); ctx.rotate(-0.25); const s = lerp(2.2, 1, easeOut(es)); ctx.scale(s, s);
+      ctx.globalAlpha = es; ctx.strokeStyle = "#e03131"; ctx.lineWidth = 3.5; rrect(-56, -18, 112, 36, 6); ctx.stroke();
+      text("AUFTRAG", 0, 8, { size: 21, weight: 800, color: "#e03131", align: "center", spacing: 1 });
+      ctx.restore(); ctx.globalAlpha = 1;
+    }
+    // Munitionskisten stapeln sich am Ort
+    const n = Math.floor(clamp((st - 2.0) / 5.0) * 12);
+    for (let i = 0; i < n; i++) {
+      const col = i % 4, row = Math.floor(i / 4);
+      const fall = clamp((st - 2.0 - i * (5.0 / 12)) / 0.35);
+      const bx = x + 34 + col * 34, by = y - 30 - row * 24 - (1 - easeOut(fall)) * 60;
+      ctx.globalAlpha = fall;
+      ctx.fillStyle = "#5b6b3a"; rrect(bx, by, 30, 20, 3); ctx.fill();
+      ctx.fillStyle = "#c9b458"; ctx.fillRect(bx + 4, by + 8, 22, 3);
+    }
+    ctx.globalAlpha = 1;
+    // Zeitstrahl Lieferung
+    const ez = clamp((st - 3.2) / 0.5);
+    if (ez > 0) {
+      ctx.globalAlpha = ez;
+      const zx = x - 150, zy = y + 70, zw = 300;
+      ctx.fillStyle = "rgba(0,8,36,.75)"; rrect(zx - 14, zy - 34, zw + 28, 74, 12); ctx.fill();
+      text("Lieferung", zx, zy - 12, { size: 15, color: "rgba(255,255,255,.7)" });
+      ctx.fillStyle = "rgba(255,255,255,.25)"; rrect(zx, zy, zw, 8, 4); ctx.fill();
+      ctx.fillStyle = "#4eaaeb"; rrect(zx, zy, zw * clamp((st - 3.4) / 4), 8, 4); ctx.fill();
+      ["2026", "2027", "2028"].forEach((j, i) => text(j, zx + i * zw / 2, zy + 30, { size: 15, weight: 600, align: i === 0 ? "left" : i === 2 ? "right" : "center" }));
+      ctx.globalAlpha = 1;
+    }
+    ortsmarke(ort, null);
+    infokarte(a, st);
+  },
+
+  tiefschlag(a, lt, d) {
+    const st = lt - FLUG, s = [a.start.lon, a.start.lat], z = [a.ort.lon, a.ort.lat];
+    const ip = d3.geoInterpolate(s, z), FLZ = 3.2;
+    const [zx, zy] = P(z);
+    // Ziel: Werk
+    if (sichtbar(z)) {
+      ctx.fillStyle = "#2a3a4f"; ctx.fillRect(zx - 26, zy - 22, 52, 22);
+      ctx.fillRect(zx - 20, zy - 42, 8, 20); ctx.fillRect(zx + 6, zy - 36, 8, 14);
+      ctx.fillStyle = "#4a5f78"; ctx.beginPath(); ctx.moveTo(zx - 26, zy - 22); ctx.lineTo(zx - 13, zy - 30); ctx.lineTo(zx, zy - 22); ctx.lineTo(zx + 13, zy - 30); ctx.lineTo(zx + 26, zy - 22); ctx.fill();
+      text(a.ort.name.split(" · ")[0], zx + 34, zy - 4, { size: 19, weight: 600, halo: 5 });
+    }
+    if (sichtbar(s)) { ortsmarke(s, null, 0.8); }
+    if (st < 0) { infokarte(a, st); return; }
+    // Drei Drohnen, versetzt
+    for (let k = 0; k < 3; k++) {
+      const f = clamp((st - k * 0.45) / FLZ);
+      if (f <= 0 || f >= 1) continue;
+      ctx.setLineDash([6, 7]); ctx.strokeStyle = "rgba(255,190,120,.7)"; ctx.lineWidth = 2;
+      ctx.beginPath(); pfad({ type: "LineString", coordinates: d3.range(0, f + 0.001, 0.02).map(ip) }); ctx.stroke(); ctx.setLineDash([]);
+      const p1 = P(ip(f)), p0 = P(ip(Math.max(0, f - 0.01)));
+      const ang = Math.atan2(p1[1] - p0[1], p1[0] - p0[0]);
+      ctx.save(); ctx.translate(p1[0], p1[1] + (k - 1) * 10); ctx.rotate(ang);
+      ctx.fillStyle = "#f4f4f4"; ctx.beginPath(); ctx.moveTo(12, 0); ctx.lineTo(-9, -10); ctx.lineTo(-5, 0); ctx.lineTo(-9, 10); ctx.closePath(); ctx.fill();
+      ctx.restore();
+    }
+    // Einschlag
+    const ti = st - FLZ;
+    if (ti > 0 && sichtbar(z)) {
+      const fl = clamp(ti / 0.5);
+      ctx.fillStyle = `rgba(255,240,200,${0.9 * (1 - fl)})`; ctx.beginPath(); ctx.arc(zx, zy - 15, 20 + fl * 70, 0, 7); ctx.fill();
+      for (let k = 0; k < 2; k++) {
+        const r = clamp((ti - k * 0.3) / 1.2);
+        ctx.strokeStyle = `rgba(255,150,60,${0.8 * (1 - r)})`; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(zx, zy - 10, 10 + r * 110, 0, 7); ctx.stroke();
+      }
+      // Feuer + Rauch
+      for (let k = 0; k < 14; k++) {
+        const ph = ((ti * 0.35 + k / 14) % 1);
+        if (ti < k * 0.12) continue;
+        const rx = zx + Math.sin(k * 7.3) * 14 + ph * 34, ry = zy - 26 - ph * 150;
+        ctx.fillStyle = `rgba(110,115,125,${0.5 * (1 - ph)})`; ctx.beginPath(); ctx.arc(rx, ry, 10 + ph * 30, 0, 7); ctx.fill();
+      }
+      for (let k = 0; k < 6; k++) {
+        const fx = zx - 16 + k * 6.5, fh = 12 + 8 * Math.abs(Math.sin(lt * 9 + k * 2));
+        ctx.fillStyle = k % 2 ? "rgba(255,120,30,.9)" : "rgba(255,200,60,.9)";
+        ctx.beginPath(); ctx.ellipse(fx, zy - 24 - fh / 2, 4, fh / 2, 0, 0, 7); ctx.fill();
+      }
+    }
+    infokarte(a, st);
+  },
+
+  lieferung(a, lt, d) {
+    const st = lt - FLUG, s = [a.start.lon, a.start.lat], e = [a.ende.lon, a.ende.lat];
+    const ip = d3.geoInterpolate(s, e);
+    ortsmarke(s, "Berlin"); ortsmarke(e, "Kyjiw");
+    // Person
+    const im = BILDER[a.id];
+    const pe = easeOut(clamp((st + 0.6) / 0.6));
+    if (a.person && pe > 0 && im && im.complete) {
+      const px = 92, py = 230, pr = 64;
+      ctx.globalAlpha = pe;
+      if (sichtbar(s)) { const [bx, by] = P(s); ctx.strokeStyle = "rgba(255,255,255,.5)"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(px, py + pr); ctx.lineTo(bx, by); ctx.stroke(); }
+      ctx.save(); ctx.beginPath(); ctx.arc(px, py, pr, 0, 7); ctx.clip();
+      const sc = (pr * 2) / Math.min(im.width, im.height * 0.8);
+      ctx.drawImage(im, px - im.width * sc / 2, py - pr - 4, im.width * sc, im.height * sc);
+      ctx.restore();
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(px, py, pr, 0, 7); ctx.stroke();
+      text(a.person.name, px + pr + 18, py - 6, { size: 26, weight: 700, halo: 6 });
+      text(a.person.rolle, px + pr + 18, py + 22, { size: 17, color: "rgba(255,255,255,.8)", halo: 5 });
+      text(a.person.nachweis, px + pr + 18, py + 46, { size: 12, color: "rgba(255,255,255,.5)" });
+      ctx.globalAlpha = 1;
+    }
+    if (st < 0) return;
+    // Route + Konvoi
+    const fr = clamp(st / 4.5);
+    ctx.strokeStyle = "rgba(78,170,235,.9)"; ctx.lineWidth = 3;
+    ctx.beginPath(); pfad({ type: "LineString", coordinates: d3.range(0, easeIO(fr) + 0.001, 0.02).map(ip) }); ctx.stroke();
+    for (let k = 0; k < 4; k++) {
+      const f = clamp(easeIO(fr) - k * 0.035, 0, 0.98);
+      if (fr <= k * 0.05) continue;
+      const p1 = P(ip(f)), p0 = P(ip(Math.max(0, f - 0.01)));
+      const ang = Math.atan2(p1[1] - p0[1], p1[0] - p0[0]);
+      ctx.save(); ctx.translate(p1[0], p1[1]); ctx.rotate(ang);
+      ctx.fillStyle = "#6b7d4a"; rrect(-14, -6, 20, 12, 2); ctx.fill();
+      ctx.fillStyle = "#8fa265"; rrect(7, -5, 8, 10, 2); ctx.fill();
+      ctx.restore();
+    }
+    // Schutzkuppel über Kyjiw
+    const kd = st - 4.6;
+    if (kd > 0 && sichtbar(e)) {
+      const [kx, ky] = P(e), kr = 95 * easeOut(clamp(kd / 0.8));
+      const g = ctx.createRadialGradient(kx, ky, kr * 0.2, kx, ky, kr);
+      g.addColorStop(0, "rgba(78,170,235,.05)"); g.addColorStop(1, "rgba(78,170,235,.35)");
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(kx, ky, kr, Math.PI, 0); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = "rgba(160,215,255,.9)"; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(kx, ky, kr, Math.PI, 0); ctx.stroke();
+      // anfliegende Ziele werden abgefangen
+      for (let k = 0; k < 3; k++) {
+        const t0 = 1.2 + k * 1.3, f = (kd - t0) / 1.0;
+        if (f < 0 || f > 1.6) continue;
+        const ax = kx + 230 - 140 * clamp(f), ay = ky - 160 + 60 * clamp(f) + k * 25;
+        if (f < 1) { ctx.fillStyle = "#e03131"; ctx.beginPath(); ctx.arc(ax, ay, 5, 0, 7); ctx.fill(); }
+        else { const fe = (f - 1) / 0.6; ctx.fillStyle = `rgba(255,230,150,${1 - fe})`; ctx.beginPath(); ctx.arc(ax, ay, 6 + fe * 22, 0, 7); ctx.fill(); }
+        if (f > 0.7 && f < 1) { ctx.strokeStyle = "rgba(160,215,255,.9)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(kx, ky - kr); ctx.lineTo(ax, ay); ctx.stroke(); }
+      }
+    }
+    infokarte(a, st);
+  },
+
+  termine(a, lt, d) {
+    const st = lt - FLUG;
+    const e = easeOut(clamp(lt / 0.6));
+    ctx.globalAlpha = e;
+    text("TERMINE", 40, 1010, { size: 18, weight: 700, color: "#4eaaeb", spacing: 2 });
+    ctx.globalAlpha = 1;
+    a.termine.forEach((tm, i) => {
+      const t0 = 0.2 + i * 3.0, f = clamp((st - t0) / 0.5);
+      const ll = [tm.lon, tm.lat];
+      // Liste unten
+      const fl = easeOut(clamp((st - t0) / 0.5));
+      if (fl > 0) {
+        ctx.globalAlpha = fl;
+        const y = 1060 + i * 82;
+        ctx.fillStyle = "#ffffff"; rrect(40, y, W - 80, 66, 14); ctx.fill();
+        ctx.fillStyle = "#e03131"; rrect(40, y, 150, 66, [14, 0, 0, 14]); ctx.fill();
+        text(tm.datum, 115, y + 41, { size: 21, weight: 700, align: "center" });
+        text(tm.name, 208, y + 31, { size: 22, weight: 700, color: "#000824" });
+        text(tm.ort, 208, y + 55, { size: 17, color: "#5c6b7a" });
+        ctx.globalAlpha = 1;
+      }
+      if (f <= 0 || !sichtbar(ll)) return;
+      const [x, y] = P(ll);
+      const drop = easeBack(f);
+      ctx.globalAlpha = clamp(f * 2);
+      ctx.fillStyle = "#e03131";
+      const py = y - 46 + (1 - drop) * -80;
+      ctx.beginPath(); ctx.arc(x, py, 15, Math.PI * 0.85, Math.PI * 2.15); ctx.lineTo(x, py + 40); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(x, py, 6, 0, 7); ctx.fill();
+      text(`${tm.ort} · ${tm.datum}`, x + 22, py + 4, { size: 19, weight: 700, halo: 5 });
+      ctx.globalAlpha = 1;
+    });
+  },
+
+  aktie(a, lt, d) {
+    const st = lt - FLUG * 0.5;
+    const ed = clamp(st / 0.6);
+    ctx.fillStyle = `rgba(0,8,36,${0.7 * ed})`; ctx.fillRect(0, 0, W, H);
+    if (ed <= 0) return;
+    ctx.globalAlpha = ed;
+    const x = 40, y = 330, w = W - 80, h = 640;
+    ctx.fillStyle = "#ffffff"; rrect(x, y, w, h, 24); ctx.fill();
+    text("RHEINMETALL-AKTIE", x + 32, y + 52, { size: 19, weight: 700, color: "#0f72b5", spacing: 1.5 });
+    text(a.schluss, x + 32, y + 118, { size: 58, weight: 800, color: "#000824" });
+    text(a.veraenderung, x + w - 32, y + 112, { size: 32, weight: 700, color: "#2f9e44", align: "right" });
+    text(a.stand, x + 32, y + 150, { size: 17, color: "#5c6b7a" });
+    // Diagramm
+    const gx = x + 92, gy = y + 200, gw = w - 124, gh = 340;
+    const werte = a.kurs.map(k => k[1]);
+    const ymin = 680, ymax = 820;
+    const sx = i => gx + i * gw / (werte.length - 1), sy = v => gy + gh - (v - ymin) / (ymax - ymin) * gh;
+    ctx.strokeStyle = "#e3e8ee"; ctx.lineWidth = 1;
+    [700, 750, 800].forEach(v => {
+      ctx.beginPath(); ctx.moveTo(gx, sy(v)); ctx.lineTo(gx + gw, sy(v)); ctx.stroke();
+      text(v + " €", gx - 12, sy(v) + 6, { size: 16, color: "#5c6b7a", align: "right" });
+    });
+    [0, Math.floor((werte.length - 1) / 2), werte.length - 1].forEach(i =>
+      text(a.kurs[i][0], sx(i), gy + gh + 30, { size: 16, color: "#5c6b7a", align: i === 0 ? "left" : i === werte.length - 1 ? "right" : "center" }));
+    const fz = clamp((st - 0.6) / 3.5) * (werte.length - 1);
+    ctx.strokeStyle = "#e03131"; ctx.lineWidth = 4; ctx.lineJoin = "round"; ctx.beginPath();
+    for (let i = 0; i <= Math.floor(fz); i++) (i ? ctx.lineTo : ctx.moveTo).call(ctx, sx(i), sy(werte[i]));
+    let kopfX = sx(0), kopfY = sy(werte[0]);
+    if (fz < werte.length - 1) { const i = Math.floor(fz), r = fz - i; kopfX = lerp(sx(i), sx(i + 1), r); kopfY = lerp(sy(werte[i]), sy(werte[i + 1]), r); ctx.lineTo(kopfX, kopfY); }
+    else { kopfX = sx(werte.length - 1); kopfY = sy(werte[werte.length - 1]); }
+    ctx.stroke();
+    ctx.fillStyle = "#e03131"; ctx.beginPath(); ctx.arc(kopfX, kopfY, 7, 0, 7); ctx.fill();
+    // Jahrestief markieren
+    const tf = clamp((st - 4.5) / 0.5);
+    if (tf > 0) {
+      ctx.globalAlpha = ed * tf;
+      text("Jahrestief 20.11.", sx(0) + 14, sy(werte[0]) + 30, { size: 16, weight: 600, color: "#e03131" });
+    }
+    ctx.globalAlpha = 1;
+  },
+
+  ende(a, lt, d) {
+    const e = easeOut(clamp((lt - 0.5) / 0.8));
+    ctx.globalAlpha = e;
+    text("Einen guten Tag.", W / 2, 1080, { size: 44, weight: 700, align: "center" });
+    text("Lagebild W&A · Musterausgabe", W / 2, 1124, { size: 19, color: "rgba(255,255,255,.65)", align: "center" });
+    ctx.globalAlpha = 1;
+  }
+};
+
+// ---------- Bild zu Zeitpunkt t (deterministisch, auch für die spätere Videoaufnahme) ----------
+function bild(t) {
+  ctx.setTransform(SK, 0, 0, SK, 0, 0);
+  const i = abschnittBei(t), a = DB.abschnitte[i], lt = t - beginn[i];
+  const k = kamera(i, lt);
+  const landAn = a.land && lt > FLUG * 0.6 ? a.land : null;
+  globus(k, landAn, t);
+  if (DEBUG === "globus") return;
+  SZENEN[a.szene](a, lt, dauer[i]);
+  kopf(t);
+}
+window.bild = bild;
+
+// ---------- Wiedergabe ----------
+// Eine Tonspur (feste Stimme); das Bild folgt der Abspielposition.
+const STIMME = DB.stimmen[0].id;
+const ton = new Audio(`audio/${STIMME}.mp3`); ton.preload = "auto";
+let endHalt = null;
+ton.onended = () => { endHalt = performance.now(); zeigePause(false); };
+zeitachse(window.ZEITEN[STIMME]);
+function zeit() {
+  if (endHalt !== null) return Math.min(gesamt - 0.001, ton.duration + (performance.now() - endHalt) / 1000);
+  return ton.currentTime;
+}
+function springe(sek) {
+  endHalt = null;
+  ton.currentTime = Math.max(0, Math.min(sek, (ton.duration || gesamt) - 0.05));
+  ton.play().catch(() => {}); zeigePause(false);
+}
+function schleife() { rueckspulSchritt(); bild(zeit()); requestAnimationFrame(schleife); }
+
+// Rückmeldung per Symbol
+const PFAD_PAUSE = "M7 5h4v14H7zM13 5h4v14h-4z", PFAD_PLAY = "M8 5v14l11-7z";
+function blitz(id) { const el = document.getElementById(id); el.classList.add("an"); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove("an"))); }
+function zeigePause(pausiert) {
+  document.getElementById("z-mitte-pfad").setAttribute("d", pausiert ? PFAD_PLAY : PFAD_PAUSE);
+  document.getElementById("z-mitte").classList.toggle("dauer", pausiert);
+}
+
+// Steuerung wie bei Stories: links / Mitte / rechts
+function mitte() {
+  if (endHalt !== null) { springe(0); return; }
+  if (ton.paused) { ton.play().catch(() => {}); zeigePause(false); document.getElementById("z-mitte-pfad").setAttribute("d", PFAD_PLAY); blitz("z-mitte"); }
+  else { ton.pause(); zeigePause(true); }
+}
+function vor() {
+  const i = abschnittBei(zeit());
+  if (i + 1 < beginn.length) springe(beginn[i + 1]); else springe(gesamt);
+  blitz("z-rechts");
+}
+function zurueck() {
+  const t = zeit(), i = abschnittBei(t);
+  springe(t - beginn[i] < 3 && i > 0 ? beginn[i - 1] : beginn[i]);
+  blitz("z-links");
+}
+// Kurz tippen = Aktion oben; lang drücken links/rechts = mit doppelter Geschwindigkeit zurück-/vorspulen
+const LANG_MS = 350, SPUL = 2;
+let druck = null, spulen = null;
+function startSpulen(zone) {
+  const warPausiert = ton.paused && endHalt === null;
+  if (zone === "rechts") {
+    if (endHalt !== null) return;
+    ton.playbackRate = SPUL; ton.play().catch(() => {});
+  } else {
+    if (endHalt !== null) { ton.currentTime = ton.duration || gesamt; endHalt = null; }
+    ton.pause();
+  }
+  spulen = { zone, warPausiert, letzte: performance.now() };
+  document.getElementById(zone === "rechts" ? "z-spul-rechts" : "z-spul-links").classList.add("dauer");
+}
+function stopSpulen() {
+  if (!spulen) return;
+  document.getElementById("z-spul-rechts").classList.remove("dauer");
+  document.getElementById("z-spul-links").classList.remove("dauer");
+  ton.playbackRate = 1;
+  if (spulen.warPausiert) ton.pause(); else if (endHalt === null) ton.play().catch(() => {});
+  spulen = null;
+}
+function rueckspulSchritt() {           // läuft in jedem Bild mit
+  if (!spulen || spulen.zone !== "links") return;
+  const jetzt = performance.now(), dt = (jetzt - spulen.letzte) / 1000; spulen.letzte = jetzt;
+  ton.currentTime = Math.max(0, ton.currentTime - SPUL * dt);
+}
+const flaeche = document.getElementById("tipp");
+flaeche.addEventListener("pointerdown", e => {
+  e.preventDefault();
+  const r = flaeche.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
+  const zone = x < 0.3 ? "links" : x > 0.7 ? "rechts" : "mitte";
+  druck = { zone, timer: zone === "mitte" ? null : setTimeout(() => { druck.lang = true; startSpulen(zone); }, LANG_MS) };
+  try { flaeche.setPointerCapture(e.pointerId); } catch {}
+});
+flaeche.addEventListener("pointerup", () => {
+  if (!druck) return;
+  clearTimeout(druck.timer);
+  if (druck.lang) stopSpulen();
+  else if (druck.zone === "links") zurueck(); else if (druck.zone === "rechts") vor(); else mitte();
+  druck = null;
+});
+flaeche.addEventListener("pointercancel", () => { if (druck) clearTimeout(druck.timer); stopSpulen(); druck = null; });
+for (const ev of ["contextmenu", "selectstart", "dragstart"]) document.querySelector(".stage").addEventListener(ev, e => e.preventDefault());
+document.addEventListener("keydown", e => {
+  if (document.getElementById("start").style.display !== "none") return;
+  if (e.code === "Space") { e.preventDefault(); mitte(); }
+  else if (e.key === "ArrowRight") vor();
+  else if (e.key === "ArrowLeft") zurueck();
+});
+document.getElementById("start").onclick = () => { document.getElementById("start").style.display = "none"; springe(0); };
+
+// Vorschau-Modus für Standbilder: index.html?t=12.5 zeigt das Bild bei Sekunde 12,5
+const q = new URLSearchParams(location.search);
+if (q.has("t")) { document.getElementById("start").style.display = "none"; const draw = () => bild(+q.get("t")); draw(); setTimeout(draw, 400); }
+else schleife();
+</script>
+</body>
+</html>

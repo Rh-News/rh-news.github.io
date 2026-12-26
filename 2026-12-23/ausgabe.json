@@ -1,0 +1,77 @@
+{
+ "format": 1,
+ "tag": "2026-12-23",
+ "datumText": "Mittwoch, 23. Dezember 2026",
+ "erstellt": "2026-12-23T05:24:30.682Z",
+ "dauer": 142.9,
+ "video": "lagebild.mp4",
+ "videoBytes": 13882670,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1698550,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Schweiz bestellt acht Skyranger 35",
+  "Bundeswehr ruft 75 Leopard 2 A8 ab",
+  "EU fördert gemeinsame Beschaffung",
+  "Prva Iskra: Drohnen-Verdacht",
+  "Zwei Letten bei Drohnenzulieferer gefasst"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Schweiz bestellt acht Skyranger 35",
+   "start": 13.34
+  },
+  {
+   "titel": "Bundeswehr ruft 75 Leopard 2 A8 ab",
+   "start": 36.11
+  },
+  {
+   "titel": "EU fördert gemeinsame Beschaffung",
+   "start": 55.57
+  },
+  {
+   "titel": "Prva Iskra: Drohnen-Verdacht",
+   "start": 75.69
+  },
+  {
+   "titel": "Zwei Letten bei Drohnenzulieferer gefasst",
+   "start": 96.78
+  },
+  {
+   "titel": "Termine",
+   "start": 115.29
+  },
+  {
+   "titel": "Aktie",
+   "start": 124.21
+  },
+  {
+   "titel": "Ende",
+   "start": 137.47,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Manuel Hagel – Foto: -stk, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Manuel_Hagel_at_Deutsches_Musikfest_2025_P1078385.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Schweiz bestellt acht Skyranger 35 – Foto: Boevaya mashina, Wikimedia Commons, CC BY-SA 3.0 de",
+   "link": "https://commons.wikimedia.org/wiki/File:Boxer_Skyranger_30_at_ILA-2026.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Bundeswehr ruft 75 Leopard 2 A8 ab – Foto: Christoph893, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Leopard_2-A8.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "format": 1,
+ "tag": "2026-12-15",
+ "datumText": "Dienstag, 15. Dezember 2026",
+ "erstellt": "2026-12-15T05:22:57.794Z",
+ "dauer": 142.45,
+ "video": "lagebild.mp4",
+ "videoBytes": 15746895,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1693147,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Haushaltsausschuss: 17 Vorhaben",
+  "Kubilius: Luftabwehr zu langsam",
+  "GEM-T: 30 % Vorkasse bei 2,4 Mrd. €",
+  "Auch NASAMS-Raketen verzögert",
+  "TNT-Versorgung hängt an wenigen Werken"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Haushaltsausschuss: 17 Vorhaben",
+   "start": 14.87
+  },
+  {
+   "titel": "Kubilius: Luftabwehr zu langsam",
+   "start": 36.14
+  },
+  {
+   "titel": "GEM-T: 30 % Vorkasse bei 2,4 Mrd. €",
+   "start": 54.78
+  },
+  {
+   "titel": "Auch NASAMS-Raketen verzögert",
+   "start": 74.74
+  },
+  {
+   "titel": "TNT-Versorgung hängt an wenigen Werken",
+   "start": 93.4
+  },
+  {
+   "titel": "Termine",
+   "start": 114.39
+  },
+  {
+   "titel": "Aktie",
+   "start": 126.35
+  },
+  {
+   "titel": "Ende",
+   "start": 137.87,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Andrius Kubilius – Foto: European Commission Audiovisual Service, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Kubilius_EC_Portrait_2024.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Haushaltsausschuss: 17 Vorhaben – Foto: Jürgen Matern, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Kubilius: Luftabwehr zu langsam – Foto: Copyright © 2007 David Monniaux, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:MBDA_Aster_p1220947.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "GEM-T: 30 % Vorkasse bei 2,4 Mrd. € – Foto: Bernd vdB, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Patriot_missile_launch_b.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Auch NASAMS-Raketen verzögert – Foto: Defencie Nederlands, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:NASAMS_launcher_Mk2_in_Ductch_service.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "TNT-Versorgung hängt an wenigen Werken – Foto: Pit1233, Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Nitrochem_-_biurowiec.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

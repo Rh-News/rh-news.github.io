@@ -1,0 +1,96 @@
+{
+ "format": 1,
+ "tag": "2026-12-14",
+ "datumText": "Montag, 14. Dezember 2026",
+ "erstellt": "2026-12-14T05:25:56.897Z",
+ "dauer": 187.05,
+ "video": "lagebild.mp4",
+ "videoBytes": 21640995,
+ "audio": "lagebild.mp3",
+ "audioBytes": 2228559,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Explosion im Sprengstoffwerk Prva Iskra",
+  "Polen will Abschüsse über der Ukraine",
+  "Selenskyj fordert Abfangraketen",
+  "Ukraine trifft russische Zulieferwerke",
+  "US-Senat wendet Shutdown ab"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Wochenend-Rückblick",
+   "start": 12.89
+  },
+  {
+   "titel": "Explosion im Sprengstoffwerk Prva Iskra",
+   "start": 30.08
+  },
+  {
+   "titel": "Polen will Abschüsse über der Ukraine",
+   "start": 57.98
+  },
+  {
+   "titel": "Selenskyj fordert Abfangraketen",
+   "start": 78.82
+  },
+  {
+   "titel": "Ukraine trifft russische Zulieferwerke",
+   "start": 109.58
+  },
+  {
+   "titel": "US-Senat wendet Shutdown ab",
+   "start": 135.85
+  },
+  {
+   "titel": "Termine",
+   "start": 154.87
+  },
+  {
+   "titel": "Aktie",
+   "start": 170.81
+  },
+  {
+   "titel": "Ende",
+   "start": 182.58,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Radosław Sikorski – Foto: Martin Lahousse, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Rados%C5%82aw_Sikorski.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Explosion im Sprengstoffwerk Prva Iskra – Foto: Bjoertvedt, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Polen will Abschüsse über der Ukraine – Foto: U.S. Marine Corps photo by Cpl. Tyler Andrews, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Patriot_missile_firing_during_Balikatan_2023.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Ukraine trifft russische Zulieferwerke – Foto: Алексей Иванов, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:CombatLaunching2018-16.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "US-Senat wendet Shutdown ab – Foto: Martin Falbisoner, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+   "linkText": "Bildseite"
+  }
+ ]
+}

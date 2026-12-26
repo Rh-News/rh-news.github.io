@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "tag": "2026-12-24",
+ "datumText": "Donnerstag, 24. Dezember 2026",
+ "erstellt": "2026-12-24T05:23:12.084Z",
+ "dauer": 133.65,
+ "video": "lagebild.mp4",
+ "videoBytes": 13237214,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1587768,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Erste Weihnachts-Waffenruhe in Kraft",
+  "KNDS gehört je zur Hälfte Bund und Frankreich",
+  "EDIP: 81 % der ersten Mittel für Munition",
+  "FP-7: Erster Treffer, Engpass bei Motoren",
+  "Litauen: Verteidigungsbudget 2027 beschlossen"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Erste Weihnachts-Waffenruhe in Kraft",
+   "start": 14.44
+  },
+  {
+   "titel": "KNDS gehört je zur Hälfte Bund und Frankreich",
+   "start": 33.48
+  },
+  {
+   "titel": "EDIP: 81 % der ersten Mittel für Munition",
+   "start": 55.64
+  },
+  {
+   "titel": "FP-7: Erster Treffer, Engpass bei Motoren",
+   "start": 73.84
+  },
+  {
+   "titel": "Litauen: Verteidigungsbudget 2027 beschlossen",
+   "start": 90.41
+  },
+  {
+   "titel": "Termine",
+   "start": 106.13
+  },
+  {
+   "titel": "Aktie",
+   "start": 116.25
+  },
+  {
+   "titel": "Ende",
+   "start": 128.53,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Tom Enders – Foto: Matti Blume, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Tom_Enders,_ILA_2018,_Sch%C3%B6nefeld_(1X7A5699-2).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "KNDS gehört je zur Hälfte Bund und Frankreich – Foto: Christoph893, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Leopard_2-A8.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Litauen: Verteidigungsbudget 2027 beschlossen – Foto: Ardfern, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Seimas_Palace,_Vilnius,_April_2015_(03).JPG",
+   "linkText": "Bildseite"
+  }
+ ]
+}

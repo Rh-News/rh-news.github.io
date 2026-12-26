@@ -1,0 +1,77 @@
+{
+ "format": 1,
+ "tag": "2026-12-20",
+ "datumText": "Sonntag, 20. Dezember 2026",
+ "erstellt": "2026-12-20T05:21:58.055Z",
+ "dauer": 137.45,
+ "video": "lagebild.mp4",
+ "videoBytes": 13157003,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1633246,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "GRU-Verdacht nach Prva-Iskra-Explosion",
+  "Europa baut TNT-Kapazitäten aus",
+  "Dänemark prüft Aster-30-Fertigung",
+  "Polens Niedźwiedź 2028 vertragsreif",
+  "Warnung vor verdeckter Mobilmachung"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "GRU-Verdacht nach Prva-Iskra-Explosion",
+   "start": 15.4
+  },
+  {
+   "titel": "Europa baut TNT-Kapazitäten aus",
+   "start": 38.46
+  },
+  {
+   "titel": "Dänemark prüft Aster-30-Fertigung",
+   "start": 56.25
+  },
+  {
+   "titel": "Polens Niedźwiedź 2028 vertragsreif",
+   "start": 74.82
+  },
+  {
+   "titel": "Warnung vor verdeckter Mobilmachung",
+   "start": 90.88
+  },
+  {
+   "titel": "Termine",
+   "start": 107.71
+  },
+  {
+   "titel": "Aktie",
+   "start": 119.65
+  },
+  {
+   "titel": "Ende",
+   "start": 132.98,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Władysław Kosiniak-Kamysz – Foto: U.S. Secretary of Defense, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Kosiniak-Kamysz_2025_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Robert Brovdi – Foto: U.S. Army USArmyEURAF by Susanne Goebel, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Robert_Madyar_Brovdi_July_2025.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Dänemark prüft Aster-30-Fertigung – Foto: Kevin.B, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Syst%C3%A8me_SAMP-T_(14_juillet_2021)_(1).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "format": 1,
+ "tag": "2026-12-21",
+ "datumText": "Montag, 21. Dezember 2026",
+ "erstellt": "2026-12-21T05:23:31.590Z",
+ "dauer": 164.2,
+ "video": "lagebild.mp4",
+ "videoBytes": 17914944,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1954404,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Polen plant 155-mm-Treibladungswerk",
+  "EU kündigt 9,85 Mrd. € für die Ukraine an",
+  "US-Senat stoppt Verteidigungsgesetz",
+  "Rheinmetall: Ziel 1,1 Mio. Schuss 2030",
+  "Deutschland und Israel: mehr Kooperation"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Wochenend-Rückblick",
+   "start": 13.56
+  },
+  {
+   "titel": "Polen plant 155-mm-Treibladungswerk",
+   "start": 26.76
+  },
+  {
+   "titel": "EU kündigt 9,85 Mrd. € für die Ukraine an",
+   "start": 45.86
+  },
+  {
+   "titel": "US-Senat stoppt Verteidigungsgesetz",
+   "start": 65.73
+  },
+  {
+   "titel": "Rheinmetall: Ziel 1,1 Mio. Schuss 2030",
+   "start": 86.61
+  },
+  {
+   "titel": "Deutschland und Israel: mehr Kooperation",
+   "start": 108.97
+  },
+  {
+   "titel": "Termine",
+   "start": 131.2
+  },
+  {
+   "titel": "Aktie",
+   "start": 147.63
+  },
+  {
+   "titel": "Ende",
+   "start": 159.79,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Polen plant 155-mm-Treibladungswerk – Foto: АрміяInform, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:UA_AHS_Krab_03.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "EU kündigt 9,85 Mrd. € für die Ukraine an – Foto: EmDee, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "US-Senat stoppt Verteidigungsgesetz – Foto: Diliff, Wikimedia Commons, CC BY 2.5",
+   "link": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Rheinmetall: Ziel 1,1 Mio. Schuss 2030 – Foto: Capt. Thomas McCarty, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:DM125_155mm_smoke_artillery_shells_by_Rheinmetall_-_German_Army_-_Dynamic_Front_25.webp",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Deutschland und Israel: mehr Kooperation – Foto: Photographer's name not specified, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Arrow_anti-ballistic_missile_launch.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}
