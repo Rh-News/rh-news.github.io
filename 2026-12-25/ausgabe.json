@@ -1,0 +1,77 @@
+{
+ "format": 1,
+ "tag": "2026-12-25",
+ "datumText": "Freitag, 25. Dezember 2026",
+ "erstellt": "2026-12-25T05:22:08.792Z",
+ "dauer": 133.5,
+ "video": "lagebild.mp4",
+ "videoBytes": 11910670,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1585783,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Weihnachtswaffenruhe: erste Verstöße",
+  "Estland erhält letzte K9-Haubitzen",
+  "Australien holt PrSM-Fertigung ins Land",
+  "Italien verschärft Golden-Power-Kontrolle",
+  "Kiew: Raketen überflogen Belarus"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Weihnachtswaffenruhe: erste Verstöße",
+   "start": 12.55
+  },
+  {
+   "titel": "Estland erhält letzte K9-Haubitzen",
+   "start": 34.21
+  },
+  {
+   "titel": "Australien holt PrSM-Fertigung ins Land",
+   "start": 57.01
+  },
+  {
+   "titel": "Italien verschärft Golden-Power-Kontrolle",
+   "start": 76.4
+  },
+  {
+   "titel": "Kiew: Raketen überflogen Belarus",
+   "start": 92.89
+  },
+  {
+   "titel": "Termine",
+   "start": 105.73
+  },
+  {
+   "titel": "Aktie",
+   "start": 117.21
+  },
+  {
+   "titel": "Ende",
+   "start": 128.63,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Andrij Sybiha – Foto: U.S. Department of State from United States, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Andrii_Sybiha_in_Kyiv,_Ukraine_on_11_September_2024_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Italien verschärft Golden-Power-Kontrolle – Foto: DellaGherardesca, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_-_esterno.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

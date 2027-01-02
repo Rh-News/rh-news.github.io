@@ -1,0 +1,87 @@
+{
+ "format": 1,
+ "tag": "2027-01-02",
+ "datumText": "Samstag, 2. Januar 2027",
+ "erstellt": "2027-01-02T05:20:37.233Z",
+ "dauer": 157.55,
+ "video": "lagebild.mp4",
+ "videoBytes": 16547616,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1874558,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Bundeswehr 2027: Lieferfahrplan mit Verzug",
+  "USA und Israel greifen Iran wieder an",
+  "Desna: billige Flugabwehr gegen Jet-Drohnen",
+  "Tusk warnt vor mehr Hybridkriegsführung",
+  "Neujahrsreden: Ukraine-Hilfe, Wahlrisiko Frankreich"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Bundeswehr 2027: Lieferfahrplan mit Verzug",
+   "start": 12.47
+  },
+  {
+   "titel": "USA und Israel greifen Iran wieder an",
+   "start": 44.47
+  },
+  {
+   "titel": "Desna: billige Flugabwehr gegen Jet-Drohnen",
+   "start": 70.33
+  },
+  {
+   "titel": "Tusk warnt vor mehr Hybridkriegsführung",
+   "start": 89.39
+  },
+  {
+   "titel": "Neujahrsreden: Ukraine-Hilfe, Wahlrisiko Frankreich",
+   "start": 108.6
+  },
+  {
+   "titel": "Termine",
+   "start": 129.68
+  },
+  {
+   "titel": "Aktie",
+   "start": 139.22
+  },
+  {
+   "titel": "Ende",
+   "start": 153.02,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Donald Tusk – Foto: https://www.flickr.com/people/45198836@N04, Wikimedia Commons, CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Donald_Tusk_EPP_Summit_2023.png",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Friedrich Merz – Foto: Steffen Prößdorf, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Bundeswehr 2027: Lieferfahrplan mit Verzug – Foto: Boevaya mashina, Wikimedia Commons, CC BY-SA 3.0 de",
+   "link": "https://commons.wikimedia.org/wiki/File:Boxer_Skyranger_30_left_side_at_ILA-2024.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "USA und Israel greifen Iran wieder an – Foto: U.S. Air Force photo by Master Sgt. Lee Osberry, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Israel_Air_Force_F-15D_Squadron_133.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Tusk warnt vor mehr Hybridkriegsführung – Foto: Bahnfrend, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Royal_Castle,_Warsaw,_2006_(01).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

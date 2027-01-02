@@ -1,0 +1,87 @@
+{
+ "format": 1,
+ "tag": "2026-12-29",
+ "datumText": "Dienstag, 29. Dezember 2026",
+ "erstellt": "2026-12-29T05:24:39.314Z",
+ "dauer": 143.2,
+ "video": "lagebild.mp4",
+ "videoBytes": 16457510,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1702455,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Geleakter RAND-Bericht: doppelter Verbrauch",
+  "Ukraine warnt vor Großschlag mit 70 Raketen",
+  "Pentagon lobt Preis für Abfangflugkörper aus",
+  "Putin räumt Marschflugkörper über Finnland ein",
+  "Australien kauft Tomahawk statt lokal zu fertigen"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Geleakter RAND-Bericht: doppelter Verbrauch",
+   "start": 13.98
+  },
+  {
+   "titel": "Ukraine warnt vor Großschlag mit 70 Raketen",
+   "start": 32.21
+  },
+  {
+   "titel": "Pentagon lobt Preis für Abfangflugkörper aus",
+   "start": 53.24
+  },
+  {
+   "titel": "Putin räumt Marschflugkörper über Finnland ein",
+   "start": 68.96
+  },
+  {
+   "titel": "Australien kauft Tomahawk statt lokal zu fertigen",
+   "start": 90.01
+  },
+  {
+   "titel": "Termine",
+   "start": 108.47
+  },
+  {
+   "titel": "Aktie",
+   "start": 123.93
+  },
+  {
+   "titel": "Ende",
+   "start": 138.89,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Alexander Stubb – Foto: FinnishGovernment, Wikimedia Commons, CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Tasavallan_presidentin_virkaanastujaiset_1.3.2024_-_43_(cropped_2).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Geleakter RAND-Bericht: doppelter Verbrauch – Foto: SECWAR, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_visits_Arkansas_on_27_February_2026_-_22.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Pentagon lobt Preis für Abfangflugkörper aus – Foto: Idmental, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Shahed_136_rendering.png",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Australien kauft Tomahawk statt lokal zu fertigen – Foto: Cliff, Wikimedia Commons, CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:BGM-109_Tomahawk_Ship-launched_Cruise_Missile.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

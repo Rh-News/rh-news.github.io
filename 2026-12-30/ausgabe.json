@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "tag": "2026-12-30",
+ "datumText": "Mittwoch, 30. Dezember 2026",
+ "erstellt": "2026-12-30T05:23:05.519Z",
+ "dauer": 163.6,
+ "video": "lagebild.mp4",
+ "videoBytes": 16769319,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1947243,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Exportgenehmigungen auf Rekord: 20,7 Mrd. €",
+  "Angriff auf Kiew vor der Waffenruhe",
+  "USA lockern ITAR-Regel für Verbündete",
+  "Italien verlängert Ukraine-Hilfsdekret",
+  "Ukraine bestellt über 1 Mio. Drohnen"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Exportgenehmigungen auf Rekord: 20,7 Mrd. €",
+   "start": 12.44
+  },
+  {
+   "titel": "Angriff auf Kiew vor der Waffenruhe",
+   "start": 42.85
+  },
+  {
+   "titel": "USA lockern ITAR-Regel für Verbündete",
+   "start": 66.49
+  },
+  {
+   "titel": "Italien verlängert Ukraine-Hilfsdekret",
+   "start": 86.17
+  },
+  {
+   "titel": "Ukraine bestellt über 1 Mio. Drohnen",
+   "start": 104.61
+  },
+  {
+   "titel": "Termine",
+   "start": 128.97
+  },
+  {
+   "titel": "Aktie",
+   "start": 143.55
+  },
+  {
+   "titel": "Ende",
+   "start": 159.21,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Johann Wadephul – Foto: Foto-AG Gymnasium Melle, Wikimedia Commons, CC BY 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Wadephul,_Johann-1249.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Giorgia Meloni – Foto: Governo Italiano, Wikimedia Commons, CC BY 3.0 it",
+   "link": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Exportgenehmigungen auf Rekord: 20,7 Mrd. € – Foto: Alan Wilson from Peterborough, Cambs, UK, Wikimedia Commons, CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Leopard_2_prototype_at_Mus%C3%A9e_des_Blind%C3%A9s,_Saumur,_France_(53358545390).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Ukraine bestellt über 1 Mio. Drohnen – Foto: Trydence, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Ukrainian_drone_R18,_Aerorozvidka_(5).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

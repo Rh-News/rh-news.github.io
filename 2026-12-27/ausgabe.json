@@ -1,0 +1,77 @@
+{
+ "format": 1,
+ "tag": "2026-12-27",
+ "datumText": "Sonntag, 27. Dezember 2026",
+ "erstellt": "2026-12-27T05:20:43.538Z",
+ "dauer": 134.35,
+ "video": "lagebild.mp4",
+ "videoBytes": 14178300,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1596157,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Kanada vergibt 18 Munitionsaufträge",
+  "Selenskyj warnt vor Großangriff",
+  "Drohne stürzt in Ostpolen ab",
+  "Ukraine verdoppelt Drohnenaufträge",
+  "EDIRPA-Bilanz: 11 Mrd. € Beschaffung"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Kanada vergibt 18 Munitionsaufträge",
+   "start": 13.07
+  },
+  {
+   "titel": "Selenskyj warnt vor Großangriff",
+   "start": 33.87
+  },
+  {
+   "titel": "Drohne stürzt in Ostpolen ab",
+   "start": 50.47
+  },
+  {
+   "titel": "Ukraine verdoppelt Drohnenaufträge",
+   "start": 66.47
+  },
+  {
+   "titel": "EDIRPA-Bilanz: 11 Mrd. € Beschaffung",
+   "start": 83.05
+  },
+  {
+   "titel": "Termine",
+   "start": 98.83
+  },
+  {
+   "titel": "Aktie",
+   "start": 113.8
+  },
+  {
+   "titel": "Ende",
+   "start": 130.05,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Wolodymyr Selenskyj – Foto: Press Service of the President of Ukraine, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_(31-12-2025)_(cropped).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Kanada vergibt 18 Munitionsaufträge – Foto: Jonathan Mallard, Wikimedia Commons, CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:M777_Light_Towed_Howitzer_1.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Drohne stürzt in Ostpolen ab – Foto: Luxetowiec, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:20170916_Hrubiesz%C3%B3w_23.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

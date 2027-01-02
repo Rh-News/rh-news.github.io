@@ -1,0 +1,81 @@
+{
+ "format": 1,
+ "tag": "2026-12-28",
+ "datumText": "Montag, 28. Dezember 2026",
+ "erstellt": "2026-12-28T05:23:14.601Z",
+ "dauer": 156.55,
+ "video": "lagebild.mp4",
+ "videoBytes": 16479608,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1862477,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Bayern: Betriebe sollen Drohnen abwehren",
+  "NATO bietet Japan Beschaffungspakt an",
+  "Lockheed plant Lenkwaffenwerk in Avalon",
+  "Finnland: Ch-101 nahe Munitionslager",
+  "229 Drohnen in einer Nacht"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Wochenend-Rückblick",
+   "start": 13.76
+  },
+  {
+   "titel": "Bayern: Betriebe sollen Drohnen abwehren",
+   "start": 32.39
+  },
+  {
+   "titel": "NATO bietet Japan Beschaffungspakt an",
+   "start": 53
+  },
+  {
+   "titel": "Lockheed plant Lenkwaffenwerk in Avalon",
+   "start": 67.01
+  },
+  {
+   "titel": "Finnland: Ch-101 nahe Munitionslager",
+   "start": 84.08
+  },
+  {
+   "titel": "229 Drohnen in einer Nacht",
+   "start": 107.23
+  },
+  {
+   "titel": "Termine",
+   "start": 125.87
+  },
+  {
+   "titel": "Aktie",
+   "start": 138.63
+  },
+  {
+   "titel": "Ende",
+   "start": 152.34,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Alexander Stubb – Foto: FinnishGovernment, Wikimedia Commons, CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Tasavallan_presidentin_virkaanastujaiset_1.3.2024_-_43_(cropped_2).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Bayern: Betriebe sollen Drohnen abwehren – Foto: U.S. Marine Corps photo by Sgt. Amelia Kang, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:KAMANDAG_8-_Philippine,_15th_MEU_Marines_Counter_Drone_Threats_(8706558).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Finnland: Ch-101 nahe Munitionslager – Foto: Командування Повітряних Сил ЗСУ / Air Force Comma…, Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Russian_Kh-101_missile_shot_in_Vinnytsia_Oblast,_2023-01-26_(01).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

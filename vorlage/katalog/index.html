@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lagebild W&amp;A – Szenenkatalog</title>
+<link rel="stylesheet" href="../schrift.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin:0; background:#05070d; color:#fff; font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif; }
+  .wrap { display:flex; gap:24px; justify-content:center; align-items:flex-start; padding:16px; flex-wrap:wrap; }
+  .stage { position:relative; height:min(88vh, 1280px); aspect-ratio:9/16; border-radius:18px; overflow:hidden; background:#000824;
+    box-shadow:0 10px 40px rgba(0,0,0,.6); cursor:pointer; -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+  canvas { width:100%; height:100%; display:block; }
+  .liste { max-width:380px; }
+  h1 { font-size:22px; margin:4px 0 6px; }
+  .liste p { font-size:14px; color:#9fb3c8; line-height:1.5; margin:0 0 14px; }
+  h2 { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:#4eaaeb; margin:16px 0 8px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chips button { font:inherit; font-size:14px; padding:9px 14px; border-radius:999px; border:1px solid #2a4a6e; background:#0b1a30; color:#dce8f5; cursor:pointer; }
+  .chips button[aria-pressed="true"] { background:#0f72b5; border-color:#0f72b5; color:#fff; }
+  @media (max-width:700px) { .wrap { padding:0; gap:12px; } .stage { height:auto; width:100vw; border-radius:0; } .liste { padding:0 14px 24px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="stage" id="stage" title="Tippen: Szene neu starten"><canvas id="c" width="1080" height="1920"></canvas></div>
+  <div class="liste">
+    <h1>Szenenkatalog</h1>
+    <p>Alle Szenen des Lagebild-Videos mit Beispielen aus dem Newsletter-Archiv (Nov./Dez. 2026, gekürzt, nicht neu geprüft).
+      Ohne Ton; die Szene läuft in Schleife. Tippen auf das Bild startet sie neu.</p>
+    <div id="gruppen"></div>
+  </div>
+</div>
+<script src="../lib/d3.min.js"></script>
+<script src="../lib/topojson-client.min.js"></script>
+<script src="../lib/world.js"></script>
+<script src="../lib/flaggen/flaggen.js"></script>
+<script src="../lagebild.js"></script>
+<script src="../szenen.js"></script>
+<script src="beispiele.js"></script>
+<script>
+{
+  Lagebild.SZENEN.leer = { karte: false, zeichne() {} };
+  const cv = document.getElementById("c");
+  const q = new URLSearchParams(location.search);
+  let lb = null, start = 0, wahl = +(q.get("s") || 0);
+
+  function lade(i) {
+    wahl = i;
+    const b = BEISPIELE[i], a = Object.assign({ id: "b", dauer: 11 }, b.a);
+    const vorlauf = { id: "v", szene: "leer", dauer: 1.0, ziel: { lon: a.ziel.lon - 30, lat: Math.max(-60, a.ziel.lat - 10), zoom: 1.1 } };
+    const db = { datum: "Szenenkatalog · " + b.name, abschnitte: a.szene === "intro" ? [a] : [vorlauf, a] };
+    lb = Lagebild.erstelle(cv, db, null, { lib: "../lib/" });
+    start = performance.now();
+    document.querySelectorAll(".chips button").forEach(x => x.setAttribute("aria-pressed", +x.dataset.i === i));
+  }
+
+  // Liste nach Gruppen
+  const gruppen = {};
+  BEISPIELE.forEach((b, i) => (gruppen[b.gruppe] = gruppen[b.gruppe] || []).push(i));
+  const ziel = document.getElementById("gruppen");
+  for (const [g, idx] of Object.entries(gruppen)) {
+    const h = document.createElement("h2"); h.textContent = g; ziel.appendChild(h);
+    const box = document.createElement("div"); box.className = "chips";
+    for (const i of idx) { const k = document.createElement("button"); k.textContent = BEISPIELE[i].name; k.dataset.i = i; k.onclick = () => lade(i); box.appendChild(k); }
+    ziel.appendChild(box);
+  }
+  document.getElementById("stage").addEventListener("click", () => { start = performance.now(); });
+
+  document.fonts.load('700 20px "Inter"').then(() => Promise.all(["400", "600", "800"].map(w => document.fonts.load(`${w} 20px "Inter"`)))).finally(() => {
+    lade(wahl);
+    if (q.has("t")) { lb.bild(+q.get("t")); return; }
+    const schleife = () => { lb.bild(((performance.now() - start) / 1000) % lb.gesamt); requestAnimationFrame(schleife); };
+    schleife();
+  });
+}
+</script>
+</body>
+</html>

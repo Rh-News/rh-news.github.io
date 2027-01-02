@@ -1,0 +1,271 @@
+{
+ "format": 1,
+ "tag": "2026-12-07",
+ "datum": "Montag, 7. Dezember 2026",
+ "abschnitte": [
+  {
+   "id": "intro",
+   "szene": "intro",
+   "ziel": {
+    "lon": 22,
+    "lat": 50,
+    "zoom": 1
+   },
+   "punkte": [
+    "Belgien bestellt 20 Skyranger 30",
+    "Schweiz lockert Kriegsmaterialgesetz",
+    "Rheinmetall-Aktie erholt sich"
+   ],
+   "text": "Guten Morgen. Das ist das Lagebild [[en:Weapon and Ammunition]] für Montag, den 7. Dezember. Heute geht es um Flugabwehr für Belgien, um das neue Kriegsmaterialgesetz der Schweiz und um die Rheinmetall-Aktie."
+  },
+  {
+   "id": "rueckblick",
+   "szene": "rueckblick",
+   "ziel": {
+    "lon": 15,
+    "lat": 52,
+    "zoom": 3.2
+   },
+   "stationen": [
+    {
+     "name": "Bern",
+     "text": "Kriegsmaterialgesetz angenommen",
+     "lon": 7.45,
+     "lat": 46.95
+    },
+    {
+     "name": "Kyjiw",
+     "text": "über 1.960 Drohnen in einer Woche",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "name": "Vilnius",
+     "text": "100 CV90 bestellt",
+     "lon": 25.28,
+     "lat": 54.69
+    }
+   ],
+   "text": "Zuerst ein kurzer Blick auf das Wochenende. In der Schweiz haben die Stimmberechtigten das Kriegsmaterialgesetz angenommen. Die Ukraine meldet über 1.960 russische Drohnen in einer Woche. Und Litauen hat 100 Schützenpanzer vom Typ CV90 bestellt."
+  },
+  {
+   "id": "auftrag",
+   "szene": "auftrag",
+   "ware": "fahrzeuge",
+   "ort": {
+    "name": "Belgien",
+    "lon": 4.35,
+    "lat": 50.85
+   },
+   "land": "056",
+   "ziel": {
+    "lon": 4.35,
+    "lat": 50.85,
+    "zoom": 6
+   },
+   "kategorie": "Auftrag",
+   "ampel": "gruen",
+   "titel": "Belgien bestellt 20 Skyranger 30",
+   "fakten": [
+    "Teil des Programms „Blue Dome“",
+    "Lieferung ab Ende 2028",
+    "mittlerer dreistelliger Mio.-€-Betrag"
+   ],
+   "text": "Nun zu den wichtigsten Meldungen. Belgien bestellt 20 Flugabwehrpanzer Skyranger 30 bei Rheinmetall. Sie sind Teil des Programms Blue Dome und sollen ab Ende 2028 geliefert werden. Der Auftrag liegt im mittleren dreistelligen Millionenbereich."
+  },
+  {
+   "id": "gesetz",
+   "szene": "gesetz",
+   "ja": 54.3,
+   "ort": {
+    "name": "Schweiz",
+    "lon": 7.45,
+    "lat": 46.95
+   },
+   "land": "756",
+   "ziel": {
+    "lon": 7.9,
+    "lat": 46.9,
+    "zoom": 7
+   },
+   "kategorie": "Abstimmung",
+   "ampel": "gruen",
+   "titel": "Schweiz lockert Kriegsmaterialgesetz",
+   "fakten": [
+    "Exporte in 36 Länder erleichtert",
+    "Ukraine bleibt ausgeschlossen"
+   ],
+   "text": "Weiter in die Schweiz. Mit gut 54 Prozent haben die Stimmberechtigten das neue Kriegsmaterialgesetz angenommen. Exporte in 36 Länder werden leichter. Lieferungen an die Ukraine bleiben aber ausgeschlossen."
+  },
+  {
+   "id": "luftangriff",
+   "szene": "luftangriff",
+   "anzahl": "289 Drohnen",
+   "anzahlText": "in einer Nacht",
+   "ort": {
+    "name": "Ukraine",
+    "kurz": "Kyjiw",
+    "lon": 30.52,
+    "lat": 50.45
+   },
+   "land": "804",
+   "ziel": {
+    "lon": 32.5,
+    "lat": 50.2,
+    "zoom": 4.5
+   },
+   "kategorie": "Angriff",
+   "ampel": "gruen",
+   "titel": "Größter Angriff auf das Energienetz",
+   "fakten": [
+    "17 ballistische Raketen",
+    "59 Marschflugkörper",
+    "Ziel: Energieversorgung"
+   ],
+   "text": "In der Ukraine meldet die Luftwaffe den bislang größten Angriff auf das Energienetz. Russland setzte in einer Nacht 289 Drohnen, 17 ballistische Raketen und 59 Marschflugkörper ein. Ein großer Teil wurde abgefangen."
+  },
+  {
+   "id": "unternehmen",
+   "szene": "unternehmen",
+   "richtung": "runter",
+   "wert": "33–37 Mrd. €",
+   "werteText": "Umsatzziel 2030",
+   "ort": {
+    "name": "Düsseldorf · Rheinmetall",
+    "lon": 6.78,
+    "lat": 51.23
+   },
+   "land": "276",
+   "ziel": {
+    "lon": 6.78,
+    "lat": 51.23,
+    "zoom": 6.5
+   },
+   "kategorie": "Unternehmen",
+   "ampel": "gruen",
+   "titel": "Rheinmetall kappt Ziele für 2030",
+   "fakten": [
+    "zuvor rund 45–50 Mrd. €",
+    "Marge um 20 %",
+    "W&A: 10–12 Mrd. € Umsatz"
+   ],
+   "text": "Zu Rheinmetall selbst. Das Unternehmen senkt seine Umsatzziele für 2030 auf 33 bis 37 Milliarden Euro. Zuvor waren es rund 45 bis 50 Milliarden. Für die Division [[en:Weapon and Ammunition]] erwartet Rheinmetall 10 bis 12 Milliarden Euro Umsatz."
+  },
+  {
+   "id": "sabotage",
+   "szene": "sabotage",
+   "ort": {
+    "name": "Estland",
+    "kurz": "Tallinn",
+    "lon": 24.75,
+    "lat": 59.44
+   },
+   "land": "233",
+   "ziel": {
+    "lon": 24.75,
+    "lat": 59,
+    "zoom": 6
+   },
+   "kategorie": "Sabotage",
+   "ampel": "gruen",
+   "titel": "Anschlagsversuch auf Rüstungsfirma Threod",
+   "fakten": [
+    "8 Festnahmen",
+    "russischer Militärgeheimdienst vermutet",
+    "Grenzübergänge ab 1.12. zu"
+   ],
+   "text": "Und nach Estland. Dort haben die Behörden einen Anschlagsversuch auf die Rüstungsfirma Threod vereitelt. Acht Personen wurden festgenommen. Hinter dem Plan wird der russische Militärgeheimdienst vermutet."
+  },
+  {
+   "id": "termine",
+   "szene": "termine",
+   "ziel": {
+    "lon": 9.5,
+    "lat": 52.2,
+    "zoom": 6
+   },
+   "termine": [
+    {
+     "datum": "9.–10.12.",
+     "name": "GSIS",
+     "ort": "Hamburg",
+     "lon": 9.99,
+     "lat": 53.55
+    },
+    {
+     "datum": "11.03.2027",
+     "name": "Rheinmetall-Jahreszahlen",
+     "ort": "Düsseldorf",
+     "lon": 6.78,
+     "lat": 51.23
+    }
+   ],
+   "text": "Ein Blick auf die Termine. Übermorgen und am Donnerstag findet in Hamburg die GSIS statt. Und am 11. März legt Rheinmetall die Zahlen für das Gesamtjahr vor."
+  },
+  {
+   "id": "aktie",
+   "szene": "aktie",
+   "ziel": {
+    "lon": 8,
+    "lat": 50,
+    "zoom": 2.2
+   },
+   "kurs": [
+    [
+     "20.11.",
+     693.4
+    ],
+    [
+     "23.11.",
+     725.2
+    ],
+    [
+     "24.11.",
+     734.5
+    ],
+    [
+     "25.11.",
+     735.8
+    ],
+    [
+     "26.11.",
+     765.7
+    ],
+    [
+     "27.11.",
+     791.1
+    ],
+    [
+     "30.11.",
+     774.4
+    ],
+    [
+     "02.12.",
+     769.1
+    ],
+    [
+     "04.12.",
+     800.2
+    ]
+   ],
+   "schluss": "800,20 €",
+   "veraenderung": "+4,55 %",
+   "stand": "Schluss 04.12.",
+   "markierung": {
+    "index": 0,
+    "text": "Jahrestief 20.11."
+   },
+   "text": "Zum Schluss die Aktie. Rheinmetall schloss zuletzt bei 800 Euro und 20 Cent, ein Plus von gut viereinhalb Prozent. Seit dem Jahrestief am 20. November hat sich der Kurs deutlich erholt."
+  },
+  {
+   "id": "ende",
+   "szene": "ende",
+   "ziel": {
+    "lon": 22,
+    "lat": 50,
+    "zoom": 1
+   },
+   "text": "Das war das Lagebild für heute. Einen guten Tag."
+  }
+ ]
+}

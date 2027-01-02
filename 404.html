@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000824">
+<title>Lagebild W&amp;A</title>
+<!-- GitHub Pages zeigt diese Seite für jede unbekannte Adresse. Tagesadressen (/JJJJ-MM-TT/) bekommen einen passenden Hinweis:
+     heute bis 10 Uhr → „wird erstellt“ (lädt jede Minute neu), heute ab 10 Uhr/gestern → „Heute kein Video“, älter → „nicht mehr verfügbar“, Zukunft → „noch nicht erschienen“. -->
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:#000824; color:#fff;
+    font-family:"Segoe UI", Roboto, Arial, sans-serif; text-align:center; padding:24px; box-sizing:border-box; }
+  main { max-width:420px; }
+  .kreis { width:56px; height:56px; margin:0 auto 20px; border-radius:50%; border:5px solid rgba(255,255,255,.2); border-top-color:#4eaaeb; }
+  .kreis.dreht { animation:dreh 1.2s linear infinite; }
+  @keyframes dreh { to { transform:rotate(360deg); } }
+  h1 { font-size:22px; margin:0 0 10px; }
+  p { color:#9fb3c8; margin:0 0 22px; line-height:1.5; }
+  a { display:inline-block; margin:6px; padding:12px 20px; border-radius:999px; background:#0f72b5; color:#fff; text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kreis" id="kreis"></div>
+  <h1 id="titel">Seite nicht gefunden</h1>
+  <p id="text">Diese Adresse gibt es nicht.</p>
+  <a href="/aktuell/">Neueste Ausgabe</a>
+  <a href="/">Alle Ausgaben</a>
+</main>
+<script>
+(function () {
+  var m = location.pathname.match(/\/(\d{4})-(\d{2})-(\d{2})(\/|\/index\.html)?$/);
+  if (!m) return;
+  var tag = m[1] + "-" + m[2] + "-" + m[3];
+  var heute = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Berlin" }).format(new Date());   // JJJJ-MM-TT
+  var tage = Math.round((Date.parse(heute) - Date.parse(tag)) / 864e5);
+  var datum = new Date(tag + "T12:00:00Z").toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  var titel = document.getElementById("titel"), text = document.getElementById("text");
+  document.title = "Lagebild W&A – " + datum;
+  if (isNaN(tage)) return;
+  if (tage < 0) { titel.textContent = "Noch nicht erschienen"; text.textContent = "Das Lagebild für " + datum + " gibt es noch nicht."; }
+  else if (tage === 1 || (tage === 0 && +new Intl.DateTimeFormat("de-DE", { timeZone: "Europe/Berlin", hour: "numeric", hourCycle: "h23" }).format(new Date()) >= 10)) {
+    // Bis 10 Uhr nicht fertig → an diesem Tag ist die Erstellung gescheitert; der Newsletter ist maßgeblich
+    titel.textContent = "Heute kein Video";
+    text.textContent = "Für " + datum + " gibt es leider kein Lagebild-Video. Bitte den Newsletter lesen.";
+  }
+  else if (tage === 0) {
+    titel.textContent = "Lagebild wird erstellt";
+    text.textContent = "Das Lagebild für " + datum + " wird gerade erstellt. Die Seite lädt sich jede Minute neu, bis es fertig ist.";
+    document.getElementById("kreis").className = "kreis dreht";
+    setTimeout(function () { location.reload(); }, 60000);
+  } else { titel.textContent = "Nicht mehr verfügbar"; text.textContent = "Das Lagebild für " + datum + " ist abgelaufen. Videos werden 14 Tage, die Tonfassung 30 Tage aufbewahrt."; }
+})();
+</script>
+</body>
+</html>

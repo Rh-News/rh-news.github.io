@@ -1,0 +1,92 @@
+{
+ "format": 1,
+ "tag": "2026-12-22",
+ "datumText": "Dienstag, 22. Dezember 2026",
+ "erstellt": "2026-12-22T05:24:20.661Z",
+ "dauer": 156.8,
+ "video": "lagebild.mp4",
+ "videoBytes": 16113327,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1865412,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "SAFE: 12,7 Mrd. € für zehn Staaten",
+  "Rheinmetall bekommt neuen Finanzvorstand",
+  "USA treiben Waffenverkäufe an Israel voran",
+  "Polen vereitelt mutmaßlichen GRU-Anschlag",
+  "Patria wird BAE-Partner beim CV90"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "SAFE: 12,7 Mrd. € für zehn Staaten",
+   "start": 13.56
+  },
+  {
+   "titel": "Rheinmetall bekommt neuen Finanzvorstand",
+   "start": 39.89
+  },
+  {
+   "titel": "USA treiben Waffenverkäufe an Israel voran",
+   "start": 63.16
+  },
+  {
+   "titel": "Polen vereitelt mutmaßlichen GRU-Anschlag",
+   "start": 81.93
+  },
+  {
+   "titel": "Patria wird BAE-Partner beim CV90",
+   "start": 103.23
+  },
+  {
+   "titel": "Termine",
+   "start": 126.72
+  },
+  {
+   "titel": "Aktie",
+   "start": 139.89
+  },
+  {
+   "titel": "Ende",
+   "start": 152.18,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Tomasz Siemoniak – Foto: Ministry of the Interior and Administration of Po…, Wikimedia Commons, CC BY 3.0 pl",
+   "link": "https://commons.wikimedia.org/wiki/File:Tomasz_Siemoniak_2024.png",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "SAFE: 12,7 Mrd. € für zehn Staaten – Foto: EmDee, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Rheinmetall bekommt neuen Finanzvorstand – Foto: Kai Pilger, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_Panorama.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "USA treiben Waffenverkäufe an Israel voran – Foto: IDF Spokesperson's Unit photographer, Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:F-16I_(IAF).jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Polen vereitelt mutmaßlichen GRU-Anschlag – Foto: Komenda Miejska Policji w Koszalinie, Wikimedia Commons, gemeinfrei",
+   "link": "https://commons.wikimedia.org/wiki/File:Polish_police_officers_and_vehicles.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Patria wird BAE-Partner beim CV90 – Foto: Soldatnytt, Wikimedia Commons, CC BY 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Army_Summit_09_(Combat_Vehicle_90).jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}

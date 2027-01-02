@@ -1,0 +1,72 @@
+{
+ "format": 1,
+ "tag": "2027-01-01",
+ "datumText": "Freitag, 1. Januar 2027",
+ "erstellt": "2027-01-01T05:23:34.291Z",
+ "dauer": 141.4,
+ "video": "lagebild.mp4",
+ "videoBytes": 13419354,
+ "audio": "lagebild.mp3",
+ "audioBytes": 1680719,
+ "kapitelJson": "kapitel.json",
+ "untertitel": "untertitel.vtt",
+ "titelbild": "titelbild.jpg",
+ "inhalt": [
+  "Estland plant Munitionsvorräte",
+  "Ukraine wirbt um EU-Darlehen",
+  "Aselsan: Lenkmunition für 274 Mio. $",
+  "Neujahrs-Waffenruhe: Stromnetz unter Beschuss",
+  "Hanwha: K9A2 einsatztauglich"
+ ],
+ "kapitel": [
+  {
+   "titel": "Überblick",
+   "start": 0
+  },
+  {
+   "titel": "Estland plant Munitionsvorräte",
+   "start": 13.47
+  },
+  {
+   "titel": "Ukraine wirbt um EU-Darlehen",
+   "start": 33.84
+  },
+  {
+   "titel": "Aselsan: Lenkmunition für 274 Mio. $",
+   "start": 54.13
+  },
+  {
+   "titel": "Neujahrs-Waffenruhe: Stromnetz unter Beschuss",
+   "start": 67.18
+  },
+  {
+   "titel": "Hanwha: K9A2 einsatztauglich",
+   "start": 90.45
+  },
+  {
+   "titel": "Termine",
+   "start": 107.47
+  },
+  {
+   "titel": "Aktie",
+   "start": 119.58
+  },
+  {
+   "titel": "Ende",
+   "start": 136.04,
+   "zeigen": false
+  }
+ ],
+ "nachweise": [
+  {
+   "text": "Roksolana Pidlasa – Foto: Opanasenko2234, Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Pidlasa%D0%A0%D0%BE%D0%BA%D1%81%D0%BE%D0%BB%D0%B0%D0%BD%D0%B0%D0%BF%D1%96%D0%B4%D0%BB%D0%B0%D1%81%D0%B0667.jpg",
+   "linkText": "Bildseite"
+  },
+  {
+   "text": "Estland plant Munitionsvorräte – Foto: I7HAI, Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Border_wall_russia-estomia.jpg",
+   "linkText": "Bildseite"
+  }
+ ]
+}
